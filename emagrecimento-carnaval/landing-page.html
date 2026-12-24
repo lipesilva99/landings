@@ -1,0 +1,760 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Protocolo Seca 30 — Carnaval | Treino de 30 dias com foco e disciplina</title>
+<meta name="description" content="Programa de treino de 30 dias pro Carnaval: 4 treinos com estímulos diferentes, progressão de carga registrada na planilha e checkup semanal. Não é promessa — é foco e disciplina. Academia ou em casa.">
+<style>
+*{box-sizing:border-box}
+:root{--roxo:#5B21B6;--roxo2:#7C3AED;--escuro:#2E1065;--cta:#F97316;--cta2:#EA580C;--bg:#FAF7FF;--ink:#1F2937;--mut:#6B7280;--ok:#16A34A;--linha:#E9E2F7}
+html{scroll-behavior:smooth;overflow-x:clip}
+html.js .reveal{opacity:0;transform:translateY(14px);transition:opacity .5s ease,transform .5s ease}
+html.js .reveal.vis{opacity:1;transform:none}
+body{margin:0;font-family:system-ui,-apple-system,'Segoe UI',Arial,sans-serif;background:var(--bg);color:var(--ink);overflow-x:clip;line-height:1.5}
+.wrap{max-width:1060px;margin:0 auto;padding:0 16px}
+section{padding:34px 0}
+h2{font-size:clamp(23px,5vw,32px);line-height:1.2;margin:0 0 8px;text-align:center;color:var(--escuro)}
+.sub{text-align:center;color:var(--mut);max-width:640px;margin:0 auto 20px}
+.kicker{text-align:center;font-weight:800;letter-spacing:.12em;font-size:12px;color:var(--roxo2);text-transform:uppercase;margin-bottom:6px}
+.topbar{background:var(--escuro);color:#fff;text-align:center;font-size:13px;font-weight:700;padding:8px 12px}
+.hero{background:linear-gradient(165deg,var(--roxo),var(--escuro) 135%);color:#fff;padding:36px 0 40px;text-align:center}
+.badge{display:inline-block;background:var(--cta);color:#fff;font-weight:800;padding:7px 16px;border-radius:999px;font-size:13px;box-shadow:0 6px 18px rgba(0,0,0,.3)}
+.hero h1{font-size:clamp(30px,6.6vw,48px);line-height:1.1;margin:16px auto 8px;max-width:800px}
+.hero h1 em{font-style:normal;color:#FDBA74}
+.typing{min-height:56px;font-size:clamp(16px,4vw,19px);max-width:660px;margin:6px auto 4px;color:#EDE9FE}
+.typing::after{content:'▌';animation:blink 1s steps(1) infinite;color:var(--cta)}
+@keyframes blink{50%{opacity:0}}
+.heroGrid{display:flex;gap:26px;align-items:center;justify-content:center;flex-wrap:wrap;margin-top:24px}
+.sheetMock{width:min(320px,84vw);background:#fff;color:var(--ink);border-radius:14px;padding:14px;text-align:left;box-shadow:0 24px 50px rgba(0,0,0,.45);transform:rotate(-2deg);animation:float 4s ease-in-out infinite}
+@keyframes float{50%{transform:rotate(-.5deg) translateY(-9px)}}
+.sheetMock h3{margin:0 0 8px;color:var(--roxo);font-size:15px}
+.sheetMock table{width:100%;border-collapse:collapse;font-size:11.5px}
+.sheetMock th{background:var(--roxo2);color:#fff;padding:4px 6px;text-align:left}
+.sheetMock td{border-bottom:1px solid #E5E7EB;padding:4px 6px}
+.up{color:var(--ok);font-weight:800}
+.heroTxt{max-width:420px;text-align:left}
+.heroTxt ul{list-style:none;margin:0 0 18px;padding:0}
+.heroTxt li{padding:5px 0 5px 28px;position:relative;font-size:16px}
+.heroTxt li::before{content:'✓';position:absolute;left:0;top:5px;background:var(--ok);color:#fff;width:20px;height:20px;border-radius:50%;font-size:13px;font-weight:800;display:flex;align-items:center;justify-content:center}
+.btn{display:inline-block;background:linear-gradient(180deg,var(--cta),var(--cta2));color:#fff;font-weight:800;font-size:18px;padding:16px 30px;border:none;border-radius:14px;cursor:pointer;text-decoration:none;box-shadow:0 10px 24px rgba(249,115,22,.45);transition:transform .15s ease;width:100%;text-align:center}
+.btn:active{transform:scale(.97)}
+.btn.big{font-size:20px;padding:18px 30px}
+.selos{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-top:16px;font-size:12.5px}
+.selos span{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);padding:5px 11px;border-radius:999px}
+.entrega{margin-top:12px;font-size:14px;color:#DDD6FE}
+.car{position:relative;max-width:560px;margin:0 auto}
+.carTrack{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;padding:6px 2px 14px;scrollbar-width:none}
+.carTrack::-webkit-scrollbar{display:none}
+.slide{flex:0 0 86%;scroll-snap-align:center;background:#fff;border:1px solid var(--linha);border-radius:16px;padding:16px;box-shadow:0 8px 22px rgba(91,33,182,.08);cursor:pointer}
+.slide h3{margin:0 0 4px;color:var(--roxo);font-size:16px}
+.slide .tag{display:inline-block;background:#EDE9FE;color:var(--roxo);font-weight:700;font-size:11.5px;padding:3px 9px;border-radius:999px;margin-bottom:8px}
+.slide table{width:100%;border-collapse:collapse;font-size:12px}
+.slide th{background:var(--roxo2);color:#fff;padding:4px 6px;text-align:left}
+.slide td{border-bottom:1px solid #EEE;padding:4px 6px}
+.carBtns{display:flex;gap:10px;justify-content:center;align-items:center}
+.carBtns button{width:42px;height:42px;border-radius:50%;border:1px solid var(--linha);background:#fff;font-size:18px;cursor:pointer;color:var(--roxo)}
+.dots{display:flex;gap:6px}
+.dots i{width:8px;height:8px;border-radius:50%;background:#D6C9F5;display:block}
+.dots i.on{background:var(--roxo2)}
+.amostra{background:#fff;border:1px dashed var(--roxo2);border-radius:16px;padding:18px;max-width:720px;margin:0 auto;overflow-x:auto}
+.amostra table{width:100%;border-collapse:collapse;font-size:13px;min-width:480px}
+.amostra th{background:var(--roxo);color:#fff;padding:6px 8px;text-align:left}
+.amostra td{border-bottom:1px solid #EEE;padding:6px 8px}
+.gratis{display:inline-block;background:var(--ok);color:#fff;font-weight:800;font-size:12px;padding:4px 12px;border-radius:999px}
+.check{max-width:680px;margin:0 auto;background:#fff;border:1px solid var(--linha);border-radius:16px;padding:20px}
+.check ul{list-style:none;margin:0;padding:0}
+.check li{padding:8px 0 8px 32px;position:relative;border-bottom:1px solid #F3F0FA;font-size:16px}
+.check li:last-child{border-bottom:none}
+.check li::before{content:'✓';position:absolute;left:0;top:8px;background:var(--ok);color:#fff;width:22px;height:22px;border-radius:50%;font-size:14px;font-weight:800;display:flex;align-items:center;justify-content:center}
+.check li b{color:var(--escuro)}
+.passos{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;max-width:900px;margin:0 auto}
+.passo{background:#fff;border:1px solid var(--linha);border-radius:16px;padding:18px;text-align:center}
+.passo .n{width:44px;height:44px;border-radius:50%;background:var(--roxo2);color:#fff;font-weight:800;font-size:20px;display:flex;align-items:center;justify-content:center;margin:0 auto 10px}
+.urg{background:linear-gradient(150deg,#7C2D12,#431407);color:#fff;border-radius:18px;padding:24px 18px;text-align:center;max-width:760px;margin:0 auto}
+.urg h2{color:#fff}
+.urg .dias{font-size:clamp(38px,9vw,56px);font-weight:900;color:#FDBA74;line-height:1}
+.planos{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;max-width:820px;margin:0 auto;align-items:stretch}
+.plano{background:#fff;border:2px solid var(--linha);border-radius:18px;padding:22px;position:relative;display:flex;flex-direction:column}
+.plano.pop{border-color:var(--cta);box-shadow:0 16px 36px rgba(249,115,22,.22)}
+.plano .popTag{position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:var(--cta);color:#fff;font-weight:800;font-size:13px;padding:5px 16px;border-radius:999px;white-space:nowrap}
+.plano h3{margin:4px 0 2px;font-size:20px;color:var(--escuro);text-align:center}
+.plano .preco{font-size:38px;font-weight:900;text-align:center;color:var(--roxo);margin:8px 0 2px}
+.plano .preco small{font-size:14px;color:var(--mut);font-weight:600;display:block}
+.plano ul{list-style:none;margin:12px 0 18px;padding:0;flex:1}
+.plano li{padding:5px 0 5px 26px;position:relative;font-size:15px}
+.plano li::before{content:'✓';position:absolute;left:0;color:var(--ok);font-weight:900}
+.plano li.off{color:#9CA3AF}
+.plano li.off::before{content:'—';color:#9CA3AF}
+.garantia{max-width:720px;margin:0 auto;background:#ECFDF5;border:1px solid #A7F3D0;border-radius:16px;padding:20px;text-align:center}
+.garantia .seloG{font-size:40px}
+.sim,.jogo{max-width:680px;margin:0 auto;background:#fff;border:1px solid var(--linha);border-radius:16px;padding:20px}
+.sim label{font-weight:700;display:block;margin:12px 0 6px}
+.sim select{width:100%;padding:12px;border:1px solid var(--linha);border-radius:10px;font-size:16px;background:#fff}
+.simOut{background:#F5F3FF;border-radius:12px;padding:14px;margin-top:14px;font-size:15px}
+.ringwrap{position:relative;width:130px;height:130px;margin:0 auto;overflow:clip;overflow-clip-margin:16px}
+.ringwrap svg{transform:rotate(-90deg)}
+.ringBg{stroke:#EDE9FE}.ringFg{stroke:var(--cta);transition:stroke-dashoffset .4s ease}
+.pct{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:900;color:var(--roxo)}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:16px}
+.card{border:2px solid var(--linha);background:#FBFAFF;border-radius:12px;padding:12px;font-size:14.5px;cursor:pointer;text-align:left;position:relative;font-family:inherit;color:var(--ink)}
+.card.done{border-color:var(--ok);background:#F0FDF4}
+.card.done::after{content:'✓';position:absolute;right:10px;top:8px;color:var(--ok);font-weight:900}
+#bigstamp{display:none;text-align:center;font-size:30px;font-weight:900;color:var(--ok);border:4px solid var(--ok);border-radius:14px;padding:8px;margin:16px auto 0;max-width:340px;transform:rotate(-4deg)}
+#bigstamp.show{display:block;animation:stamp .45s ease}
+@keyframes stamp{0%{transform:scale(2.4) rotate(-4deg);opacity:0}100%{transform:scale(1) rotate(-4deg);opacity:1}}
+.spark{position:fixed;width:8px;height:8px;border-radius:50%;background:var(--cta);pointer-events:none;z-index:99;animation:spark .6s ease-out forwards}
+@keyframes spark{to{transform:translate(var(--dx),var(--dy)) scale(.2);opacity:0}}
+.faq{max-width:720px;margin:0 auto}
+.faq details{background:#fff;border:1px solid var(--linha);border-radius:12px;margin-bottom:10px;padding:4px 16px}
+.faq summary{cursor:pointer;font-weight:700;padding:12px 0;color:var(--escuro)}
+.faq p{margin:0 0 14px;color:#374151}
+.aviso{max-width:720px;margin:0 auto;font-size:13px;color:#7C5E10;background:#FFFBEB;border:1px solid #FDE68A;border-radius:12px;padding:14px}
+footer{background:var(--escuro);color:#DDD6FE;padding:28px 0 96px;font-size:13.5px;text-align:center}
+footer .pags{margin:10px 0;font-size:20px;letter-spacing:6px}
+.sticky{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--linha);box-shadow:0 -6px 20px rgba(0,0,0,.12);padding:10px 14px;display:flex;gap:12px;align-items:center;z-index:50}
+.sticky .sp{flex:1;line-height:1.25}
+.sticky .sp b{color:var(--roxo);font-size:18px}
+.sticky .sp small{color:var(--mut);display:block}
+.sticky .btn{width:auto;padding:13px 20px;font-size:16px;white-space:nowrap}
+.waMock{max-width:400px;margin:0 auto;background:#ECE5DD;border-radius:18px;overflow:hidden;box-shadow:0 12px 30px rgba(7,94,84,.18);border:1px solid #D6CFC4;text-align:left}
+.waHead{background:#075E54;color:#fff;padding:12px 16px;display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px}
+.waHead .avatar{width:36px;height:36px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;font-size:18px;flex:none}
+.waHead small{display:block;font-weight:400;font-size:12px;color:#C8E6C9}
+.waBody{padding:14px 12px 16px;display:flex;flex-direction:column;gap:8px}
+.waMsg{max-width:84%;padding:8px 11px 5px;border-radius:10px;font-size:14px;line-height:1.42;color:#1F2937;box-shadow:0 1px 1px rgba(0,0,0,.08)}
+.waMsg.in{background:#fff;align-self:flex-start;border-top-left-radius:2px}
+.waMsg.out{background:#DCF8C6;align-self:flex-end;border-top-right-radius:2px}
+.waMsg .hora{display:block;text-align:right;font-size:10.5px;color:#8696A0;margin-top:3px}
+.waMsg.out .hora{color:#4C7A57}
+.corposGrid{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 14px;scrollbar-width:none}
+.corposGrid::-webkit-scrollbar{display:none}
+.corpoCard{flex:0 0 76%;scroll-snap-align:center;background:#fff;border:1px solid var(--linha);border-radius:16px;overflow:hidden;box-shadow:0 8px 22px rgba(91,33,182,.08);margin:0}
+.corpoMedia{position:relative;aspect-ratio:4/5;background:#F3F0FF;overflow:hidden}
+.corpoMedia img,.corpoMedia video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.corpoMedia video{z-index:2}
+.corpoMedia.cssanim img{animation:treino 2.4s ease-in-out infinite}
+@keyframes treino{0%,100%{transform:scale(1.07) translateY(0)}50%{transform:scale(1.07) translateY(-7px)}}
+.corpoCard figcaption{padding:12px 14px 14px;text-align:center}
+.corpoCard figcaption b{display:block;color:var(--escuro);font-size:16px;margin-bottom:2px}
+.corpoCard figcaption span{color:var(--mut);font-size:13.5px}
+@media(min-width:720px){.corposGrid{overflow:visible;display:grid;grid-template-columns:repeat(3,1fr)}.corpoCard{flex:none}}
+.quizBox{max-width:680px;margin:0 auto;background:#fff;border:2px solid var(--roxo2);border-radius:18px;padding:20px;box-shadow:0 16px 36px rgba(91,33,182,.14)}
+.qProgTop{display:flex;justify-content:space-between;align-items:center;font-size:13px;font-weight:700;color:var(--roxo);margin-bottom:8px}
+.qProgTop .qCount{color:var(--mut)}
+.qBar{height:10px;background:#EDE9FE;border-radius:999px;overflow:hidden;margin-bottom:18px}
+.qBarFill{height:100%;width:0;background:linear-gradient(90deg,var(--roxo2),var(--cta));border-radius:999px;transition:width .45s ease}
+.qStep h3{font-size:21px;line-height:1.25;margin:0 0 4px;text-align:center;color:var(--escuro)}
+.qStep .qSub{text-align:center;color:var(--mut);font-size:14.5px;margin:0 0 16px}
+.qOpts{display:grid;gap:10px}
+.qOpts.c3{grid-template-columns:repeat(3,1fr)}
+.qOpts.c2{grid-template-columns:repeat(2,1fr)}
+.qOpts.c1{grid-template-columns:1fr}
+.qOpt{border:2px solid var(--linha);background:#FBFAFF;border-radius:14px;padding:12px 8px;cursor:pointer;font-family:inherit;color:var(--ink);font-size:15px;font-weight:700;text-align:center;transition:border-color .15s ease,background .15s ease,transform .1s ease;width:100%}
+.qOpt:active{transform:scale(.97)}
+.qOpt small{display:block;font-weight:500;color:var(--mut);font-size:12.5px;margin-top:3px;line-height:1.35}
+.qOpt.sel{border-color:var(--cta);background:#FFF7ED;box-shadow:0 6px 16px rgba(249,115,22,.25)}
+.qOptImg{padding:8px 6px 10px}
+.qOptImg img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:10px;display:block;margin-bottom:8px}
+.qBack{background:none;border:none;color:var(--roxo2);font-weight:700;font-size:14.5px;cursor:pointer;padding:10px 4px 0;font-family:inherit}
+.qBack[hidden]{display:none}
+.qResult[hidden],.qStep[hidden]{display:none}
+.qWeek{display:grid;gap:8px;margin:14px 0}
+.qDay{display:flex;gap:12px;align-items:center;background:#F5F3FF;border:1px solid var(--linha);border-radius:12px;padding:10px 14px;text-align:left}
+.qDay .d{flex:none;width:52px;font-weight:900;color:var(--roxo);font-size:14px;text-transform:uppercase}
+.qDay .t b{color:var(--escuro)}
+.qDay .t span{display:block;font-size:13px;color:var(--mut)}
+.qFocus{background:#FFFBEB;border:1px solid #FDE68A;border-radius:12px;padding:13px 15px;font-size:14.5px;text-align:left;margin:12px 0}
+.qPlano{background:#F0FDF4;border:1px solid #A7F3D0;border-radius:12px;padding:14px 15px;font-size:15px;text-align:left;margin:12px 0}
+.qPlano b{color:#065F46}
+.qFrase{text-align:center;font-weight:800;color:var(--escuro);font-size:16.5px;margin:14px 0 4px}
+.qRestart{display:block;margin:10px auto 0;background:none;border:none;color:var(--mut);font-weight:700;font-size:14px;cursor:pointer;font-family:inherit;text-decoration:underline}
+.slide.capa{text-align:center;cursor:default;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:210px;background:linear-gradient(160deg,#fff,#F5F3FF)}
+.slide.capa .lock{font-size:44px;line-height:1;margin:8px 0 4px}
+.slide.capa p{color:var(--mut);font-size:13.5px;margin:4px 0 0;max-width:340px}
+.slide.capa .abre{display:inline-block;margin-top:12px;background:#EDE9FE;color:var(--roxo);font-weight:700;font-size:12px;padding:5px 12px;border-radius:999px}
+.bump{display:flex;gap:12px;align-items:flex-start;max-width:820px;margin:18px auto 0;background:#FFFBEB;border:2px dashed var(--cta);border-radius:16px;padding:16px 18px;cursor:pointer;text-align:left}
+.bump input{width:24px;height:24px;flex:none;margin-top:2px;accent-color:var(--cta2);cursor:pointer}
+.bump .bumpTxt{flex:1;font-size:15px;line-height:1.45}
+.bump .bumpTxt b{color:#7C2D12}
+.bump .bumpPreco{flex:none;font-weight:900;color:var(--cta2);font-size:19px;white-space:nowrap}
+.exitPop{position:fixed;inset:0;background:rgba(24,8,46,.68);z-index:200;display:flex;align-items:center;justify-content:center;padding:16px}
+.exitPop[hidden]{display:none}
+.exitCard{background:#fff;border-radius:20px;max-width:480px;width:100%;padding:26px 22px 22px;position:relative;text-align:center;box-shadow:0 30px 60px rgba(0,0,0,.4);max-height:92vh;overflow-y:auto}
+.exitCard .exitX{position:absolute;top:10px;right:10px;width:36px;height:36px;border-radius:50%;border:1px solid var(--linha);background:#fff;font-size:16px;cursor:pointer;color:var(--mut)}
+.exitCard .exitKick{font-weight:800;letter-spacing:.08em;font-size:12.5px;color:var(--cta2);text-transform:uppercase;margin:0 0 6px}
+.exitCard h3{font-size:23px;line-height:1.25;color:var(--escuro);margin:0 0 10px}
+.exitCard p{font-size:15px;color:#374151;margin:0 0 12px}
+.exitPreco{font-size:19px;margin:6px 0 16px;color:var(--mut)}
+.exitPreco b{font-size:32px;color:var(--roxo);margin-left:6px}
+.exitNao{display:block;margin:12px auto 0;background:none;border:none;color:var(--mut);font-size:13.5px;cursor:pointer;font-family:inherit;text-decoration:underline}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="topbar">🔒 Compra 100% segura e protegida · Pagamento único · Acesso imediato</div>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="badge">🎭 PROTOCOLO SECA 30 — CARNAVAL</span>
+    <h1>30 dias de treino com <em>foco e disciplina</em> até o Carnaval</h1>
+    <p class="typing" id="typing"></p>
+    <p style="max-width:640px;margin:0 auto;color:#EDE9FE">Não é promessa milagrosa. É um <b>ciclo de treino estruturado</b>: 4 estímulos diferentes, carga subindo semana a semana e um checkup que mostra a sua evolução. O resultado vem do que você faz — a planilha mostra o caminho.</p>
+    <div class="heroGrid">
+      <div class="sheetMock" aria-label="Prévia da planilha de treino">
+        <h3>📋 CHECKUP SEMANAL — Semana 0 → 4</h3>
+        <table>
+          <tr><th>Semana</th><th>Peso</th><th>Cintura</th><th>Aderência</th></tr>
+          <tr><td>Semana 0</td><td>✏️ você</td><td>✏️ você</td><td>—</td></tr>
+          <tr><td>Semana 1</td><td>✏️ você</td><td>✏️ você</td><td class="up">automática</td></tr>
+          <tr><td>Semana 2</td><td>✏️ você</td><td>✏️ você</td><td class="up">automática</td></tr>
+          <tr><td>Semana 4</td><td colspan="3">variação calculada sozinha 📈</td></tr>
+        </table>
+        <p style="font-size:12px;color:#6B7280;margin:8px 0 0">+ Treinos A, B, C e D com colunas de carga S1–S4 pra registrar</p>
+      </div>
+      <div class="heroTxt">
+        <ul>
+          <li><b>4 treinos, 4 estruturas diferentes</b> — força, pirâmide, circuito metabólico e cardio + core</li>
+          <li><b>Progressão de carga registrada</b> — sem treinar “no chute”</li>
+          <li><b>Checkup semanal</b> — peso, medidas, foto e aderência</li>
+          <li><b>Academia ou em casa</b> — todo exercício tem opção sem equipamento</li>
+        </ul>
+        <a class="btn big" href="#planos" onclick="return buy()">QUERO COMEÇAR MEU CICLO</a>
+        <p class="entrega">📩 Entrega imediata: planilha + guia rápido, na área de membros e por e-mail</p>
+      </div>
+    </div>
+    <div class="selos"><span>🛡️ Garantia de 7 dias</span><span>💳 Pix e cartão</span><span>📱 Abre no celular</span><span>♾️ Sem mensalidade</span></div>
+  </div>
+</header>
+
+<section class="reveal" id="quiz">
+  <div class="wrap">
+    <p class="kicker">Monte seu plano em 30 segundos</p>
+    <h2>Responda 5 perguntas e veja sua semana pronta</h2>
+    <p class="sub">Sem achismo: a planilha monta o ciclo a partir do seu corpo, da sua meta e da sua rotina. Responda e veja na hora como fica a sua semana.</p>
+    <div class="quizBox" id="quizBox">
+      <div class="qProgTop"><span id="qStepLabel">Passo 1 de 5</span><span class="qCount" id="qStepName">Seu corpo hoje</span></div>
+      <div class="qBar"><div class="qBarFill" id="qBarFill"></div></div>
+
+      <div class="qStep" data-step="1">
+        <h3>Como é o seu corpo hoje?</h3>
+        <p class="qSub">Escolha o que mais parece com você — sem julgamento, é só o ponto de partida.</p>
+        <div class="qOpts c3">
+          <button type="button" class="qOpt qOptImg" data-q="corpo" data-v="magro"><img src="personagens/corpo-magro.webp" alt="Pessoa magra treinando com halteres" loading="lazy">Magro(a)<small>Quero ganhar massa</small></button>
+          <button type="button" class="qOpt qOptImg" data-q="corpo" data-v="acima"><img src="personagens/corpo-gordo.webp" alt="Pessoa acima do peso treinando com apoio" loading="lazy">Acima do peso<small>Quero secar com segurança</small></button>
+          <button type="button" class="qOpt qOptImg" data-q="corpo" data-v="sarado"><img src="personagens/corpo-sarado.webp" alt="Pessoa definida treinando pesado" loading="lazy">Definido(a)<small>Quero manter e evoluir</small></button>
+        </div>
+      </div>
+
+      <div class="qStep" data-step="2" hidden>
+        <h3>Qual é a sua meta até o Carnaval?</h3>
+        <p class="qSub">A meta muda o foco do ciclo — é ela que decide onde a progressão aperta.</p>
+        <div class="qOpts c1">
+          <button type="button" class="qOpt" data-q="meta" data-v="secar">🔥 Secar<small>Perder gordura e ver as medidas caírem no checkup</small></button>
+          <button type="button" class="qOpt" data-q="meta" data-v="massa">💪 Ganhar massa<small>Construir músculo com carga subindo toda semana</small></button>
+          <button type="button" class="qOpt" data-q="meta" data-v="definir">🎯 Definir<small>Manter o músculo e deixar o corpo mais desenhado</small></button>
+        </div>
+      </div>
+
+      <div class="qStep" data-step="3" hidden>
+        <h3>Quantos dias por semana você treina?</h3>
+        <p class="qSub">Seja honesto: a semana boa é a que você cumpre, não a perfeita.</p>
+        <div class="qOpts c3">
+          <button type="button" class="qOpt" data-q="dias" data-v="3">3 dias<small>Essencial e direto</small></button>
+          <button type="button" class="qOpt" data-q="dias" data-v="4">4 dias<small>O equilíbrio ideal</small></button>
+          <button type="button" class="qOpt" data-q="dias" data-v="5">5 dias<small>Máxima frequência</small></button>
+        </div>
+      </div>
+
+      <div class="qStep" data-step="4" hidden>
+        <h3>Onde você vai treinar?</h3>
+        <p class="qSub">Os 4 treinos têm versão pros dois casos — exercício por exercício.</p>
+        <div class="qOpts c2">
+          <button type="button" class="qOpt" data-q="local" data-v="academia">🏋️ Academia<small>Com máquinas e pesos livres</small></button>
+          <button type="button" class="qOpt" data-q="local" data-v="casa">🏠 Em casa<small>Halteres ou peso do corpo</small></button>
+        </div>
+      </div>
+
+      <div class="qStep" data-step="5" hidden>
+        <h3>Qual é o seu nível hoje?</h3>
+        <p class="qSub">Isso define a sua semana 1: base e técnica, ou progressão desde o início.</p>
+        <div class="qOpts c2">
+          <button type="button" class="qOpt" data-q="nivel" data-v="iniciante">🌱 Iniciante<small>Começando ou voltando agora</small></button>
+          <button type="button" class="qOpt" data-q="nivel" data-v="treina">🔥 Já treino<small>Treino com frequência hoje</small></button>
+        </div>
+      </div>
+
+      <div class="qResult" id="qResult" hidden>
+        <h3 style="font-size:21px;margin:0 0 4px;text-align:center;color:var(--escuro)">✅ Sua semana está montada</h3>
+        <p class="qSub" style="text-align:center;color:var(--mut);font-size:14.5px;margin:0" id="qResumo"></p>
+        <div class="qWeek" id="qWeek"></div>
+        <div class="qFocus" id="qFocus"></div>
+        <div class="qPlano" id="qPlano"></div>
+        <p class="qFrase">Esse é o plano que a planilha monta pra você — e o Muse registra no WhatsApp. 💬</p>
+        <p style="text-align:center;color:var(--mut);font-size:13.5px;margin:0 0 12px">Sem promessa de resultado: o plano é o caminho. Quem anda é você, com foco e disciplina.</p>
+        <a class="btn big" href="#planos" id="qCta" onclick="return buy('premium')">QUERO ESSE PLANO</a>
+        <button type="button" class="qRestart" id="qRestart">↺ Refazer o quiz</button>
+      </div>
+
+      <button type="button" class="qBack" id="qBack" hidden>← Voltar</button>
+    </div>
+  </div>
+</section>
+
+<section class="reveal" id="corpos">
+  <div class="wrap">
+    <p class="kicker">Pra todo ponto de partida</p>
+    <h2>Feito pro seu corpo de hoje</h2>
+    <p class="sub">Não importa de onde você está saindo: cada corpo tem uma meta e a planilha monta a progressão no seu nível — academia ou em casa.</p>
+    <div class="corposGrid">
+      <figure class="corpoCard">
+        <div class="corpoMedia">
+          <img src="personagens/corpo-magro.webp" alt="Pessoa magra fazendo rosca com halteres em casa" loading="lazy">
+          <video autoplay muted loop playsinline preload="metadata" poster="personagens/corpo-magro.webp" onerror="this.parentNode.classList.add('cssanim');this.remove()"><source src="personagens/treino-magro.webm" type="video/webm" onerror="this.parentNode.parentNode.classList.add('cssanim');this.parentNode.remove()"></video>
+        </div>
+        <figcaption><b>Corpo magro</b><span>Meta: ganhar massa com progressão de carga</span></figcaption>
+      </figure>
+      <figure class="corpoCard">
+        <div class="corpoMedia">
+          <img src="personagens/corpo-gordo.webp" alt="Pessoa acima do peso fazendo agachamento com apoio na cadeira em casa" loading="lazy">
+          <video autoplay muted loop playsinline preload="metadata" poster="personagens/corpo-gordo.webp" onerror="this.parentNode.classList.add('cssanim');this.remove()"><source src="personagens/treino-gordo.webm" type="video/webm" onerror="this.parentNode.parentNode.classList.add('cssanim');this.parentNode.remove()"></video>
+        </div>
+        <figcaption><b>Corpo acima do peso</b><span>Meta: secar com segurança, no seu ritmo</span></figcaption>
+      </figure>
+      <figure class="corpoCard">
+        <div class="corpoMedia">
+          <img src="personagens/corpo-sarado.webp" alt="Pessoa definida fazendo levantamento terra com halteres pesados" loading="lazy">
+          <video autoplay muted loop playsinline preload="metadata" poster="personagens/corpo-sarado.webp" onerror="this.parentNode.classList.add('cssanim');this.remove()"><source src="personagens/treino-sarado.webm" type="video/webm" onerror="this.parentNode.parentNode.classList.add('cssanim');this.parentNode.remove()"></video>
+        </div>
+        <figcaption><b>Corpo definido</b><span>Meta: definir e manter o nível</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="reveal">
+  <div class="wrap">
+    <p class="kicker">Por dentro da planilha</p>
+    <h2>As abas do seu ciclo — conteúdo fechado</h2>
+    <p class="sub">Os treinos completos (exercícios, séries e cargas) ficam fechados pra quem entra. Aqui você vê a capa de cada aba; tudo abre na área de membros, na hora da compra.</p>
+    <div class="car">
+      <div class="carTrack" id="carTrack">
+        <div class="slide capa"><span class="tag">TREINO A · FORÇA</span><h3>Inferiores</h3>
+          <div class="lock">🔒</div>
+          <p>O treino de pernas e glúteo do ciclo, com estrutura própria e colunas de carga S1–S4 pra você registrar e progredir.</p>
+          <span class="abre">Exercícios e séries abrem na área de membros</span></div>
+        <div class="slide capa"><span class="tag">TREINO B · FORÇA</span><h3>Superiores</h3>
+          <div class="lock">🔒</div>
+          <p>O treino de peito, costas, ombros e braços do ciclo, com a estrutura de pirâmide que faz a carga subir semana a semana.</p>
+          <span class="abre">Exercícios e séries abrem na área de membros</span></div>
+        <div class="slide capa"><span class="tag">TREINO C · METABÓLICO</span><h3>Corpo todo</h3>
+          <div class="lock">🔒</div>
+          <p>O treino que acelera o ciclo: corpo todo em circuito cronometrado, pra gastar mais no mesmo tempo de treino.</p>
+          <span class="abre">Estações e tempos abrem na área de membros</span></div>
+        <div class="slide capa"><span class="tag">TREINO D · CARDIO + CORE</span><h3>Cardio + abdômen</h3>
+          <div class="lock">🔒</div>
+          <p>Intervalos de cardio + estações de core, com progressão própria semana a semana.</p>
+          <span class="abre">Blocos e tempos abrem na área de membros</span></div>
+        <div class="slide capa"><span class="tag">PROGRESSÃO</span><h3>Carga subindo com regra</h3>
+          <div class="lock">🔒</div>
+          <p>As 4 semanas do ciclo, uma a uma: o que muda em cada semana e quando subir a carga, com a Regra dos 2 — sem chute.</p>
+          <span class="abre">O plano das 4 semanas abre na área de membros</span></div>
+        <div class="slide capa"><span class="tag">CHECKUP SEMANAL</span><h3>Sua evolução medida</h3>
+          <div class="lock">🔒</div>
+          <p>Peso, medidas, foto e % de aderência: a aba que mostra, em número, se o ciclo está funcionando.</p>
+          <span class="abre">A aba completa abre na área de membros</span></div>
+      </div>
+      <div class="carBtns">
+        <button type="button" id="carPrev" aria-label="Anterior">‹</button>
+        <div class="dots" id="carDots"></div>
+        <button type="button" id="carNext" aria-label="Próximo">›</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="reveal">
+  <div class="wrap">
+    <p class="kicker">O que você vai receber</p>
+    <h2>Tudo que entra no seu ciclo de 30 dias</h2>
+    <div class="check">
+      <ul>
+        <li><b>Planilha Protocolo Seca 30 (8 abas)</b> — abre no Excel, Google Planilhas ou celular</li>
+        <li><b>Minhas Metas</b> — peso atual, meta definida por você, IMC e distância da meta automáticos</li>
+        <li><b>Treino A — Inferiores</b>: séries retas + supersérie</li>
+        <li><b>Treino B — Superiores</b>: pirâmide crescente + drop-set</li>
+        <li><b>Treino C — Metabólico</b>: circuito cronometrado 40s/20s</li>
+        <li><b>Treino D — Cardio + Core</b>: intervalos + estações de 30s</li>
+        <li><b>Progressão semana a semana</b> com a Regra dos 2 (quando e quanto subir a carga)</li>
+        <li><b>Checkup semanal</b> — peso, medidas, foto e % de aderência calculada sozinha</li>
+        <li><b>Guia rápido em PDF</b> — como usar tudo em 5 passos, segurança e FAQ</li>
+        <li><b>Guia Treino no WhatsApp com o Muse (Premium)</b> — registre carga, receba o lembrete e faça o checkup direto na conversa</li>
+        <li><b>Semana tipo pronta</b> pra 3x, 4x ou 5x por semana</li>
+      </ul>
+    </div>
+    <p style="text-align:center;margin-top:18px"><a class="btn" style="max-width:420px" href="#planos" onclick="return buy()">QUERO RECEBER TUDO ISSO</a></p>
+  </div>
+</section>
+
+<section class="reveal">
+  <div class="wrap">
+    <p class="kicker">Como funciona</p>
+    <h2>É simples: 4 passos e você está treinando</h2>
+    <p class="sub">Sem complicação. Você faz uma vez o passo 1 e o resto vira rotina.</p>
+    <div class="passos">
+      <div class="passo"><div class="n">1</div><b>📝 Responda o quiz (2 min)</b><p>Você conta seu corpo de hoje, sua meta, quantos dias por semana treina e onde: academia ou em casa. É esse cadastro que monta tudo.</p></div>
+      <div class="passo"><div class="n">2</div><b>📋 Receba a planilha montada</b><p>Os 4 treinos entram nos seus dias, na ordem certa pro seu objetivo — com a carga pra registrar em cada um. Nada de treino genérico copiado da internet.</p></div>
+      <div class="passo"><div class="n">3</div><b>🏋️ Treine e registre no WhatsApp</b><p>Treinou? Manda a carga pro Muse no WhatsApp — “supino, 30kg, anota” — e ele guarda, compara com a última vez e te lembra do próximo treino <b>(guia incluso no Premium)</b>.</p></div>
+      <div class="passo"><div class="n">4</div><b>📊 Faça o checkup da semana</b><p>No seu dia fixo: peso, medidas, foto e % de aderência. Você enxerga a evolução em número — e ajusta com dado, não com chute.</p></div>
+    </div>
+    <p style="text-align:center;margin-top:16px;color:var(--mut);font-size:14.5px">Repete os passos 3 e 4 por 4 semanas. É isso. Foco e disciplina, com tudo registrado.</p>
+  </div>
+</section>
+
+<section class="reveal">
+  <div class="wrap">
+    <p class="kicker">Diferencial Premium</p>
+    <h2>Seu treino registrado no WhatsApp</h2>
+    <p class="sub">Nada de abrir planilha no meio da academia. Com o guia do Premium, você usa o <b>Muse no WhatsApp</b> como diário de treino: ele te chama na hora de treinar, diz qual é o treino do dia e registra a carga que você ditar.</p>
+    <div class="waMock" role="img" aria-label="Exemplo de conversa no WhatsApp registrando o treino com o Muse">
+      <div class="waHead"><div class="avatar">🤖</div><div>Muse — Meu Treino<small>online</small></div></div>
+      <div class="waBody">
+        <div class="waMsg in">⏰ Hora do treino! Hoje é <b>Treino B — Superiores</b> (pirâmide). Na última vez você fechou o supino com 30kg. Bora superar?<span class="hora">18:30</span></div>
+        <div class="waMsg out">Qual é o treino de hoje mesmo?<span class="hora">18:31 ✓✓</span></div>
+        <div class="waMsg in">Treino B — Superiores, em pirâmide. Suas cargas da semana passada estão aqui — é só seguir e tentar superar.<span class="hora">18:31</span></div>
+        <div class="waMsg out">Anota: supino 32,5kg, fechei a pirâmide toda. Remada 40kg.<span class="hora">19:42 ✓✓</span></div>
+        <div class="waMsg in">Registrado! ✅ Supino subiu 2,5kg — Regra dos 2 aplicada. Amanhã é <b>Treino C, metabólico</b>. Te chamo às 18:30.<span class="hora">19:42</span></div>
+      </div>
+    </div>
+    <div class="check" style="margin-top:22px">
+      <ul>
+        <li><b>Notificação no seu horário</b> — o Muse te chama em todo dia de treino, já dizendo qual é o treino</li>
+        <li><b>Registro por texto ou áudio</b> — “hoje fiz supino com 30kg, anota” e fica guardado</li>
+        <li><b>Progressão acompanhada</b> — ele compara com a última vez e aplica a Regra dos 2 por você</li>
+        <li><b>Checkup semanal na conversa</b> — peso, cintura e aderência comparados semana a semana</li>
+        <li><b>Guia com 5 prompts prontos</b> pra copiar e colar — incluso no <b>Premium</b></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="reveal">
+  <div class="wrap">
+    <div class="urg">
+      <p class="kicker" style="color:#FDBA74">⏳ O Carnaval não espera</p>
+      <h2>Faltam <span id="diasCarnaval">…</span> dias pro Carnaval</h2>
+      <div class="dias" id="diasNum">—</div>
+      <p style="max-width:560px;margin:10px auto 0">O ciclo tem 30 dias. Quem começa agora fecha o ciclo inteiro antes da folia (terça de Carnaval: <b>09/02/2027</b>). Cada semana de espera é uma semana a menos de progressão registrada — isso é matemática, não pressão.</p>
+    </div>
+  </div>
+</section>
+
+<section class="reveal" id="planos">
+  <div class="wrap">
+    <p class="kicker">Escolha seu plano</p>
+    <h2>Pagamento único. Sem mensalidade.</h2>
+    <p class="sub">Os dois planos têm a mesma garantia de 7 dias e o mesmo acesso imediato.</p>
+    <div class="planos">
+      <div class="plano">
+        <h3>Básico</h3>
+        <div class="preco"><span class="precoSlot" data-preco="basico">R$ 14,90</span><small>pagamento único</small></div>
+        <ul>
+          <li>Planilha de treino completa</li>
+          <li>Treinos A, B, C e D (4 estímulos diferentes)</li>
+          <li>Progressão de carga + Regra dos 2</li>
+          <li class="off">Checkup semanal completo</li>
+          <li class="off">Guia rápido em PDF</li>
+          <li class="off">Guia Treino no WhatsApp com o Muse</li>
+          <li class="off">Atualizações do material</li>
+        </ul>
+        <a class="btn" href="#" onclick="return buy('basico')">QUERO O BÁSICO — R$ 14,90</a>
+      </div>
+      <div class="plano pop">
+        <span class="popTag">⭐ MAIS VENDIDO</span>
+        <h3>Premium</h3>
+        <div class="preco"><span class="precoSlot" data-preco="premium">R$ 29,90</span><small>pagamento único</small></div>
+        <ul>
+          <li><b>Tudo do Básico</b></li>
+          <li>Checkup semanal completo — peso, medidas, foto e % de aderência</li>
+          <li>Guia rápido em PDF (como usar em 5 passos + segurança)</li>
+          <li><b>Guia “Treino no WhatsApp com o Muse”</b> — diário de treino no WhatsApp: lembrete na hora do treino, treino do dia e registro de carga por mensagem, com 5 prompts prontos</li>
+          <li>Atualizações do material</li>
+        </ul>
+        <a class="btn" href="#" onclick="return buy('premium')">QUERO O PREMIUM — R$ 29,90</a>
+      </div>
+    </div>
+    <label class="bump" for="bumpRefeicoes">
+      <input type="checkbox" id="bumpRefeicoes" checked>
+      <span class="bumpTxt"><b>🍽️ SIM, adicionar a Planilha de Refeições do Dia</b><br>Todas as refeições do seu dia — café, almoço, lanches e jantar — montadas pra <b>sua meta</b>, a partir do <b>seu cadastro</b> do quiz, com quantidades e trocas simples. Treino sem comida alinhada é metade do trabalho. Marcado, ela entra junto com o seu plano no checkout.</span>
+      <span class="bumpPreco">+ R$ 8,99</span>
+    </label>
+  </div>
+</section>
+
+<section class="reveal">
+  <div class="wrap">
+    <div class="garantia">
+      <div class="seloG">🛡️</div>
+      <h2 style="margin-bottom:4px">Garantia incondicional de 7 dias</h2>
+      <p style="margin:0 auto;max-width:560px">Entre, abra a planilha, monte seu ciclo e faça o primeiro treino. Se não for pra você, peça o reembolso em até 7 dias e devolvemos 100% do valor — sem formulário, sem letra miúda.</p>
+    </div>
+  </div>
+</section>
+
+<section class="reveal">
+  <div class="wrap">
+    <p class="kicker">Como é o acesso</p>
+    <h2>Comprou, já está treinando</h2>
+    <div class="passos">
+      <div class="passo"><div class="n">1</div><b>Conclua a compra</b><p>Pix ou cartão, pagamento único, nesta página segura.</p></div>
+      <div class="passo"><div class="n">2</div><b>Entre na área de membros</b><p>O acesso chega no seu e-mail na hora, com login e senha.</p></div>
+      <div class="passo"><div class="n">3</div><b>Baixe e comece</b><p>Planilha + guia em PDF. Abra no celular ou no computador e monte seu ciclo em 5 minutos.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="reveal">
+  <div class="wrap">
+    <p class="kicker">Monte sua semana</p>
+    <h2>Veja como seu ciclo fica</h2>
+    <div class="sim">
+      <label for="simDias">Quantos dias por semana você treina?</label>
+      <select id="simDias"><option value="3">3 dias</option><option value="4" selected>4 dias</option><option value="5">5 dias</option></select>
+      <label for="simLocal">Onde você treina?</label>
+      <select id="simLocal"><option value="academia" selected>Academia</option><option value="casa">Em casa</option></select>
+      <div class="simOut" id="simOut"></div>
+    </div>
+  </div>
+</section>
+
+<section class="reveal">
+  <div class="wrap">
+    <p class="kicker">Teste sua disciplina</p>
+    <h2>Monte seu kit de foco</h2>
+    <p class="sub">Toque nos 6 hábitos que sustentam o ciclo. Quem completa, começa.</p>
+    <div class="jogo">
+      <div class="ringwrap">
+        <svg width="130" height="130"><circle class="ringBg" cx="65" cy="65" r="58" fill="none" stroke-width="10"/><circle class="ringFg" id="ring" cx="65" cy="65" r="58" fill="none" stroke-width="10" stroke-linecap="round" stroke-dasharray="364.4" stroke-dashoffset="364.4"/></svg>
+        <div class="pct" id="pct">0%</div>
+      </div>
+      <div class="cards" id="gameCards">
+        <button type="button" class="card">📋 Preencher Minhas Metas hoje</button>
+        <button type="button" class="card">🏋️ Registrar a carga de todo treino</button>
+        <button type="button" class="card">⚖️ Checkup no mesmo dia da semana</button>
+        <button type="button" class="card">📸 Foto de frente e de lado toda semana</button>
+        <button type="button" class="card">🔁 Subir a carga com a Regra dos 2</button>
+        <button type="button" class="card">🎭 Fechar a semana 4 antes do Carnaval</button>
+      </div>
+      <div id="bigstamp">CICLO MONTADO ✓</div>
+      <p id="gameMsg" style="color:var(--mut);margin:14px 0 0">0 de 6 hábitos marcados</p>
+    </div>
+  </div>
+</section>
+
+<section class="reveal">
+  <div class="wrap">
+    <p class="kicker">Perguntas frequentes</p>
+    <h2>Tira sua dúvida</h2>
+    <div class="faq">
+      <details><summary>Preciso de academia pra fazer?</summary><p>Não. Todo exercício dos 4 treinos tem uma opção em casa (com halteres ou sem equipamento nenhum) escrita na própria planilha.</p></details>
+      <details><summary>Quanto peso eu vou perder em 30 dias?</summary><p>Ninguém pode prometer isso — e desconfie de quem promete. O Protocolo entrega estrutura, progressão e medição: quem define a meta é você (a planilha sugere 2 a 4 kg como referência realista de meta pessoal). O resultado depende da sua consistência, sono, alimentação e histórico.</p></details>
+      <details><summary>Como recebo o material?</summary><p>Na hora, após a confirmação do pagamento: acesso à área de membros e e-mail com a planilha (Excel/Google Planilhas) e o guia em PDF, conforme o seu plano.</p></details>
+      <details><summary>E se eu não gostar?</summary><p>Você tem 7 dias de garantia incondicional: pede o reembolso e recebe 100% de volta.</p></details>
+      <details><summary>Posso repetir o ciclo depois do Carnaval?</summary><p>Pode — e a planilha foi feita pra isso: no fim dos 30 dias, você compara o checkup da semana 4 com o da semana 0 e decide repetir subindo as cargas-base ou fazer 1 semana leve. O acesso é seu, sem mensalidade.</p></details>
+    </div>
+    <div class="aviso" style="margin-top:16px">⚠️ <b>Aviso importante:</b> o Protocolo Seca 30 é um programa de treino estruturado. Não substitui acompanhamento médico, nutricional ou de profissional de educação física. Se você tem alguma condição de saúde, lesão ou está grávida, consulte um profissional antes de começar.</div>
+    <p style="text-align:center;margin-top:22px"><a class="btn big" style="max-width:460px" href="#planos" onclick="return buy()" id="finalCta">COMEÇAR MEU CICLO DE 30 DIAS</a></p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <b style="color:#fff">Protocolo Seca 30 — Carnaval</b>
+    <div class="pags">💳 🟢 🔵 🟠 ⚫</div>
+    <p>Formas de pagamento: Pix · Visa · Mastercard · Elo · Hipercard · Boleto</p>
+    <p>🔒 Compra protegida · Garantia de 7 dias · Acesso imediato</p>
+    <p>Dúvidas? Fale com o suporte pelo e-mail informado no checkout.</p>
+    <p style="opacity:.7">Produto digital educacional de treino. Resultados individuais variam. © 2026 — Todos os direitos reservados.</p>
+  </div>
+</footer>
+
+<div class="exitPop" id="exitPop" hidden role="dialog" aria-modal="true" aria-labelledby="exitTit">
+  <div class="exitCard">
+    <button type="button" class="exitX" id="exitClose" aria-label="Fechar">✕</button>
+    <p class="exitKick">⏸️ Espera, antes de ir…</p>
+    <h3 id="exitTit">Fica com tudo: Premium + Planilha de Refeições <span style="color:var(--cta2)">incluída</span></h3>
+    <p>Você ia pagar <b>R$ 29,90</b> no Premium <b>+ R$ 8,99</b> pela Planilha de Refeições do Dia. Ficando agora, as refeições entram <b>sem os R$ 8,99</b>: treino completo, checkup semanal, registro no WhatsApp <b>e</b> todas as refeições do seu dia montadas pra sua meta.</p>
+    <div class="exitPreco"><s>R$ 38,89</s><b>R$ 29,90</b></div>
+    <a class="btn big" href="#planos" id="exitCta" onclick="return buy('premium')">QUERO FICAR COM TUDO — R$ 29,90</a>
+    <button type="button" class="exitNao" id="exitNao">Não, obrigado — prefiro decidir depois</button>
+  </div>
+</div>
+
+<div class="sticky" id="sticky">
+  <div class="sp"><b class="precoSlot" data-preco="premium">R$ 29,90</b><small>Premium · pagamento único</small></div>
+  <a class="btn" href="#planos" onclick="return buy('premium')">QUERO AGORA</a>
+</div>
+
+<script>
+document.documentElement.classList.add('js');
+/* ===== PREÇOS APROVADOS (23/12/2026) ===== */
+var PRECO_BASICO = 'R$ 14,90';
+var PRECO_PREMIUM = 'R$ 29,90';
+var CHECKOUT_URL = 'CHECKOUT_URL'; /* placeholder — trocar pela URL real do checkout */
+function buy(plano){ if(CHECKOUT_URL && CHECKOUT_URL !== 'CHECKOUT_URL'){ window.location.href = CHECKOUT_URL; } else { document.getElementById('planos').scrollIntoView({behavior:'smooth'}); } return false; }
+(function(){ var b=document.querySelector('[data-preco="basico"]'), p=document.querySelectorAll('[data-preco="premium"]');
+  if(PRECO_BASICO && b) b.textContent = PRECO_BASICO;
+  if(PRECO_PREMIUM) p.forEach(function(e){ e.textContent = PRECO_PREMIUM; }); })();
+
+/* frase digitando */
+(function(){ var frases=['4 treinos diferentes. Nenhum dia igual ao outro.','Carga registrada toda semana. Progressão de verdade.','Checkup semanal: peso, medidas, foto e aderência.','Sem promessa milagrosa. Foco e disciplina.'];
+  var el=document.getElementById('typing'), fi=0, ci=0, del=false;
+  function tick(){ var f=frases[fi]; el.textContent=f.slice(0,ci);
+    if(!del){ ci++; if(ci>f.length){ del=true; return setTimeout(tick,1500);} }
+    else { ci--; if(ci===0){ del=false; fi=(fi+1)%frases.length; } }
+    setTimeout(tick, del?18:36); }
+  if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches) tick(); else el.textContent=frases[0];
+})();
+
+/* dias até o Carnaval (data real: terça de Carnaval 09/02/2027) */
+(function(){ var alvo=new Date(2027,1,9), hoje=new Date(); hoje.setHours(0,0,0,0);
+  var d=Math.max(0, Math.round((alvo-hoje)/86400000));
+  document.getElementById('diasNum').textContent=d;
+  document.getElementById('diasCarnaval').textContent=d; })();
+
+/* carrossel da prévia */
+(function(){ var track=document.getElementById('carTrack'), slides=track.children, dots=document.getElementById('carDots'), idx=0, timer;
+  for(var i=0;i<slides.length;i++){ var it=document.createElement('i'); if(i===0) it.className='on'; dots.appendChild(it); }
+  function go(n){ idx=(n+slides.length)%slides.length; track.scrollTo({left:slides[idx].offsetLeft-2,behavior:'smooth'}); paint(); }
+  function paint(){ for(var i=0;i<dots.children.length;i++) dots.children[i].className = i===idx ? 'on' : ''; }
+  function auto(){ clearInterval(timer); timer=setInterval(function(){ go(idx+1); },3000); }
+  document.getElementById('carPrev').onclick=function(){ go(idx-1); auto(); };
+  document.getElementById('carNext').onclick=function(){ go(idx+1); auto(); };
+  track.addEventListener('scroll',function(){ var w=track.scrollLeft; for(var i=0;i<slides.length;i++){ if(Math.abs(slides[i].offsetLeft-2-w)<40){ idx=i; paint(); } } },{passive:true});
+  track.addEventListener('pointerdown',function(){ clearInterval(timer); });
+  auto();
+})();
+
+/* simulador de semana */
+(function(){ var dias=document.getElementById('simDias'), local=document.getElementById('simLocal'), out=document.getElementById('simOut');
+  var semanas={'3':'Seg = A (Inferiores) · Qua = C (Metabólico) · Sex = B (Superiores) — o D vira caminhada + core em casa.',
+    '4':'Seg = A (Inferiores) · Qua = B (Superiores) · Sex = C (Metabólico) · Sáb = D (Cardio + Core).',
+    '5':'A · B · C · D + 1 dia repetindo o treino do seu ponto fraco (glúteo, braço, abdômen ou fôlego).'};
+  function upd(){ var s=semanas[dias.value]; if(local.value==='casa') s+=' Tudo com a opção em casa de cada exercício — halteres ou peso do corpo.';
+    out.innerHTML='<b>Sua semana tipo:</b><br>'+s+'<br><span style="color:#6B7280">Checkup todo domingo, no mesmo horário. É assim por 4 semanas, com a carga subindo pela Regra dos 2.</span>'; }
+  dias.onchange=upd; local.onchange=upd; upd();
+})();
+
+/* jogo do kit de foco + faíscas */
+function sparks(x,y){ if(window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  for(var i=0;i<10;i++){ var s=document.createElement('span'); s.className='spark';
+    var a=Math.random()*Math.PI*2, d=34+Math.random()*46;
+    s.style.left=x+'px'; s.style.top=y+'px'; s.style.setProperty('--dx',Math.cos(a)*d+'px'); s.style.setProperty('--dy',Math.sin(a)*d+'px');
+    document.body.appendChild(s); setTimeout(function(el){el.remove();},650,s); } }
+(function(){ var cards=document.querySelectorAll('#gameCards .card'), ring=document.getElementById('ring'), pct=document.getElementById('pct'),
+  msg=document.getElementById('gameMsg'), stamp=document.getElementById('bigstamp'), C=364.4, done=0;
+  cards.forEach(function(c){ c.addEventListener('click',function(e){ if(c.classList.contains('done')) return;
+    c.classList.add('done'); done++; var p=Math.round(done/cards.length*100);
+    ring.style.strokeDashoffset = C - C*p/100; pct.textContent=p+'%';
+    msg.textContent = done<6 ? done+' de 6 hábitos marcados' : 'Kit completo! Seu ciclo está montado — agora é executar.';
+    sparks(e.clientX||innerWidth/2, e.clientY||200);
+    if(done===6){ stamp.classList.add('show'); setTimeout(function(){ document.getElementById('finalCta').scrollIntoView({behavior:'smooth',block:'center'}); },900); }
+  }); });
+  document.getElementById('sheetMock') && document.querySelector('.sheetMock').addEventListener('click',function(e){ sparks(e.clientX,e.clientY); });
+})();
+
+/* quiz — monte seu plano em 5 passos */
+(function(){ var box=document.getElementById('quizBox'); if(!box) return;
+  var steps=box.querySelectorAll('.qStep'), result=document.getElementById('qResult'),
+    fill=document.getElementById('qBarFill'), label=document.getElementById('qStepLabel'),
+    nameEl=document.getElementById('qStepName'), back=document.getElementById('qBack'),
+    names=['Seu corpo hoje','Sua meta','Dias por semana','Onde treina','Seu nível'],
+    ans={}, atual=1;
+  var NOMES={A:['Treino A','Inferiores — séries retas + supersérie'],B:['Treino B','Superiores — pirâmide + drop-set'],C:['Treino C','Metabólico — circuito 40s/20s'],D:['Treino D','Cardio + Core — intervalos + estações']};
+  function show(n){ atual=n;
+    steps.forEach(function(s){ s.hidden = +s.dataset.step!==n; });
+    result.hidden = n!==6;
+    fill.style.width = (n===6?100:(n-1)/5*100+10)+'%';
+    label.textContent = n===6 ? 'Plano montado ✓' : 'Passo '+n+' de 5';
+    nameEl.textContent = n===6 ? 'Sua semana personalizada' : names[n-1];
+    back.hidden = n===1 || n===6;
+    if(n===6) montar();
+  }
+  function montar(){ var dias=+ans.dias, sem=[];
+    if(dias===3){ sem=[['Seg','A'],['Qua','C'],['Sex','B']]; }
+    else if(dias===4){ sem=[['Seg','A'],['Qua','B'],['Sex','C'],['Sáb','D']]; }
+    else { sem=[['Seg','A'],['Ter','B'],['Qui','C'],['Sex','D'],['Sáb', ans.meta==='secar'?'C':(ans.meta==='massa'?'A':'B')]]; }
+    var wk=document.getElementById('qWeek'); wk.innerHTML='';
+    sem.forEach(function(d){ var t=NOMES[d[1]], div=document.createElement('div'); div.className='qDay';
+      div.innerHTML='<div class="d">'+d[0]+'</div><div class="t"><b>'+t[0]+'</b><span>'+t[1]+'</span></div>'; wk.appendChild(div); });
+    if(dias===3){ var dv=document.createElement('div'); dv.className='qDay';
+      dv.innerHTML='<div class="d">Extra</div><div class="t"><b>Treino D entra como bônus</b><span>Caminhada + core em casa nos dias de descanso, se quiser</span></div>'; wk.appendChild(dv); }
+    if(dias===5){ var ex=sem[4][1], dv2=document.createElement('p');
+      dv2.style.cssText='margin:2px 0 0;font-size:13.5px;color:#6B7280';
+      dv2.textContent='O 5º dia repete o '+NOMES[ex][0]+' — é o estímulo da sua meta, onde a progressão mais importa.';
+      wk.appendChild(dv2); }
+    var corpoTxt={magro:'corpo magro',acima:'acima do peso',sarado:'corpo definido'}[ans.corpo],
+      metaTxt={secar:'secar',massa:'ganhar massa',definir:'definir'}[ans.meta];
+    document.getElementById('qResumo').textContent='Para '+corpoTxt+', meta de '+metaTxt+': '+dias+'x por semana, '+(ans.local==='casa'?'em casa':'na academia')+', '+(ans.nivel==='iniciante'?'começando do seu nível':'no seu ritmo de quem já treina')+'.';
+    var foco={secar:'🔥 <b>Seu foco de estímulo:</b> o ciclo aperta no <b>Treino C (metabólico)</b> e no <b>Treino D (cardio + core)</b> — é onde o gasto sobe — sem abandonar a força, que é o que segura o músculo enquanto você seca. Por isso o <b>checkup semanal</b> é o coração do seu plano: peso, cintura e aderência toda semana, pra ajustar com dado, não com ansiedade.',
+      massa:'💪 <b>Seu foco de estímulo:</b> o ciclo aperta nos <b>Treinos A e B (força)</b> — séries retas, pirâmide e drop-set com a <b>Regra dos 2</b> subindo sua carga semana a semana. É a progressão registrada, e não o treino “diferentão” da semana, que constrói massa.',
+      definir:'🎯 <b>Seu foco de estímulo:</b> equilíbrio entre <b>força (A e B)</b>, pra manter e desenhar o músculo, e <b>metabólico (C)</b>, pra apertar o gasto. A progressão de carga continua subindo — definir é manter o nível de força enquanto as medidas descem no checkup.'}[ans.meta];
+    if(ans.nivel==='iniciante') foco+=' Sua <b>semana 1 é de base</b>: técnica e cargas leves (RPE 8) — a progressão começa na semana 2, sem pressa e sem lesão.';
+    if(ans.local==='casa') foco+=' Tudo com a <b>opção em casa</b> de cada exercício, escrita na planilha (halteres ou peso do corpo).';
+    document.getElementById('qFocus').innerHTML=foco;
+    var premium = ans.meta==='secar' || ans.nivel==='iniciante', pl=document.getElementById('qPlano'), cta=document.getElementById('qCta');
+    if(premium){ var motivo = ans.meta==='secar' ? 'Sua meta é <b>secar</b> — e secar sem medir é chutar. O checkup semanal completo (peso, medidas, foto e % de aderência) e o guia de registro no WhatsApp estão no <b>Premium</b>.'
+        : 'Você está <b>começando</b> — o <b>Premium</b> traz o guia rápido em PDF, o checkup semanal completo e o guia de registro no WhatsApp, pra você não se perder nas primeiras semanas.';
+      pl.innerHTML='⭐ <b>Plano recomendado pra você: Premium — '+PRECO_PREMIUM+'</b><br>'+motivo;
+      cta.textContent='QUERO O PREMIUM — '+PRECO_PREMIUM; cta.setAttribute('onclick',"return buy('premium')"); }
+    else { pl.innerHTML='✅ <b>Plano recomendado pra você: Básico — '+PRECO_BASICO+'</b><br>Você já treina e sua meta é de força/definição: a planilha completa com os 4 treinos e a progressão pela Regra dos 2 resolve o seu ciclo. Se depois quiser o checkup completo e o registro no WhatsApp, o <b>Premium ('+PRECO_PREMIUM+')</b> está logo abaixo.';
+      cta.textContent='QUERO O BÁSICO — '+PRECO_BASICO; cta.setAttribute('onclick',"return buy('basico')"); }
+  }
+  box.querySelectorAll('.qOpt').forEach(function(b){ b.addEventListener('click',function(){
+    var stepEl=b.closest('.qStep'); stepEl.querySelectorAll('.qOpt').forEach(function(o){ o.classList.remove('sel'); });
+    b.classList.add('sel'); ans[b.dataset.q]=b.dataset.v;
+    setTimeout(function(){ show(Math.min(6,atual+1)); },220);
+  }); });
+  back.addEventListener('click',function(){ if(atual>1) show(atual-1); });
+  document.getElementById('qRestart').addEventListener('click',function(){ ans={};
+    box.querySelectorAll('.qOpt').forEach(function(o){ o.classList.remove('sel'); }); show(1);
+    box.scrollIntoView({behavior:'smooth',block:'center'}); });
+  show(1);
+})();
+
+/* oferta especial de saída — Premium com refeições incluídas */
+(function(){ var pop=document.getElementById('exitPop'); if(!pop) return;
+  var shown=false, clicou=false;
+  try{ shown = sessionStorage.getItem('ps30_exit')==='1'; }catch(e){}
+  document.addEventListener('click',function(e){ var t=e.target.closest ? e.target.closest('a,button') : null;
+    if(t && ((t.getAttribute('onclick')||'').indexOf('buy')>-1)) clicou=true; },true);
+  function show(){ if(shown || clicou) return; shown=true;
+    try{ sessionStorage.setItem('ps30_exit','1'); }catch(e){}
+    pop.hidden=false; document.body.style.overflow='hidden'; }
+  function hide(){ pop.hidden=true; document.body.style.overflow=''; }
+  document.getElementById('exitClose').addEventListener('click',hide);
+  document.getElementById('exitNao').addEventListener('click',hide);
+  document.getElementById('exitCta').addEventListener('click',function(){ clicou=true; hide(); });
+  pop.addEventListener('click',function(e){ if(e.target===pop) hide(); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape' && !pop.hidden) hide(); });
+  /* gatilho 1: intenção de saída (mouse saindo pelo topo — desktop) */
+  document.addEventListener('mouseleave',function(e){ if(e.clientY<=0) show(); });
+  /* gatilho 2: rolou até o fim da página sem clicar em comprar */
+  var fimTimer=null;
+  window.addEventListener('scroll',function(){ var perto = innerHeight+scrollY > document.body.scrollHeight-140;
+    if(perto && !fimTimer && !shown && !clicou){ fimTimer=setTimeout(show,5000); }
+    if(!perto && fimTimer){ clearTimeout(fimTimer); fimTimer=null; } },{passive:true});
+})();
+
+/* reveal à prova de falha */
+(function(){ var els=document.querySelectorAll('.reveal');
+  function revealAll(){ els.forEach(function(e){ e.classList.add('vis'); }); }
+  if('IntersectionObserver' in window){ var io=new IntersectionObserver(function(en){ en.forEach(function(x){ if(x.isIntersecting){ x.target.classList.add('vis'); io.unobserve(x.target); } }); },{threshold:.08});
+    els.forEach(function(e){ io.observe(e); }); }
+  setTimeout(revealAll,1000); setTimeout(revealAll,2200);
+  window.addEventListener('load',revealAll); window.addEventListener('scroll',function(){ if(innerHeight+scrollY>document.body.scrollHeight-80) revealAll(); },{passive:true});
+  document.addEventListener('keydown',function(e){ if(e.key==='End') revealAll(); });
+})();
+</script>
+</body>
+</html>
