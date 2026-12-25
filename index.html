@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Studio Pronto — Templates pro Instagram | Vida Prática Digital</title>
+<meta name="description" content="26 templates prontos pro Instagram numa identidade só: capas, frases, dicas, ofertas e bastidores. Edite no Canva ou no celular em minutos. R$ 9,90, pagamento único.">
+<style>
+  :root{
+    --ivory:#FAF6F1; --ink:#38262C; --soft:#74605F; --rose:#B06E79; --rose-d:#8F505D;
+    --blush:#F1DDD7; --blush2:#E8C7C0; --gold:#A6825A; --dark:#30212A;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:var(--ivory);color:var(--ink);line-height:1.55}
+  .wrap{max-width:1060px;margin:0 auto;padding:0 20px}
+  h1,h2,h3,.serif{font-family:Georgia,'Times New Roman',serif}
+  em{color:var(--rose-d);font-style:italic}
+  .kicker{letter-spacing:.28em;font-size:.72rem;font-weight:700;color:var(--rose-d);text-transform:uppercase;text-align:center}
+  .kicker::before,.kicker::after{content:"";display:inline-block;width:44px;height:1px;background:var(--gold);vertical-align:middle;margin:0 14px}
+  /* HERO */
+  header{padding:64px 0 30px;text-align:center}
+  header h1{font-size:clamp(2.3rem,6vw,4rem);line-height:1.08;font-weight:700;margin:18px 0 8px}
+  header .sub{font-size:clamp(1.05rem,2.6vw,1.3rem);color:var(--soft);max-width:640px;margin:14px auto 0}
+  .price-chip{display:inline-block;margin-top:26px;background:var(--dark);color:#F7F0E9;border-radius:999px;padding:12px 28px;font-size:1rem}
+  .price-chip b{color:var(--blush2);font-size:1.25rem}
+  .cta{display:inline-block;margin-top:22px;background:var(--rose);color:#fff;font-weight:800;letter-spacing:.04em;
+       padding:18px 44px;border-radius:999px;text-decoration:none;font-size:1.1rem;box-shadow:0 10px 26px rgba(176,110,121,.4);transition:.2s}
+  .cta:hover{background:var(--rose-d);transform:translateY(-2px)}
+  .micro{display:block;margin-top:12px;font-size:.85rem;color:var(--soft)}
+  /* FEED SIMULATOR */
+  .feedbox{background:#fff;border:1px solid var(--blush);border-radius:24px;padding:26px;margin:44px auto 0;max-width:560px;box-shadow:0 18px 40px rgba(56,38,44,.08)}
+  .feedbox h3{text-align:center;font-size:1.25rem;margin-bottom:4px}
+  .feedbox p{text-align:center;color:var(--soft);font-size:.92rem;margin-bottom:16px}
+  .grid9{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+  .grid9 img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:8px;display:block}
+  .shuffle{display:block;margin:16px auto 0;background:none;border:2px solid var(--rose);color:var(--rose-d);font-weight:700;
+           padding:10px 26px;border-radius:999px;cursor:pointer;font-size:.95rem}
+  .shuffle:hover{background:var(--blush)}
+  /* SECTIONS */
+  section{padding:58px 0 8px}
+  section h2{font-size:clamp(1.7rem,4.4vw,2.5rem);text-align:center;line-height:1.15;margin:14px 0 10px}
+  section .lead{text-align:center;color:var(--soft);max-width:620px;margin:0 auto}
+  /* FILTER + GALLERY */
+  .filters{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:30px 0 22px}
+  .filters button{border:1.5px solid var(--blush2);background:#fff;color:var(--ink);padding:9px 20px;border-radius:999px;cursor:pointer;font-weight:600;font-size:.92rem}
+  .filters button.on{background:var(--rose);border-color:var(--rose);color:#fff}
+  .gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px}
+  .gallery figure{border-radius:16px;overflow:hidden;border:1px solid var(--blush);background:#fff;cursor:zoom-in}
+  .gallery img{width:100%;display:block;aspect-ratio:4/5;object-fit:cover}
+  .gallery figcaption{font-size:.8rem;color:var(--soft);padding:8px 12px}
+  /* RECEBE */
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:30px}
+  .card{background:#fff;border:1px solid var(--blush);border-radius:18px;padding:24px}
+  .card h3{font-size:1.12rem;margin-bottom:8px}
+  .card p{color:var(--soft);font-size:.95rem}
+  .card .n{font-family:Georgia,serif;font-size:1.9rem;color:var(--rose);font-weight:700}
+  /* PREÇO */
+  .price{background:var(--dark);color:#F7F0E9;border-radius:28px;padding:44px 30px;text-align:center;margin-top:34px}
+  .price .big{font-family:Georgia,serif;font-size:clamp(3rem,9vw,4.6rem);font-weight:700;color:#fff;line-height:1}
+  .price .big small{font-size:1.4rem;color:var(--blush2)}
+  .price ul{list-style:none;margin:22px auto;max-width:420px;text-align:left}
+  .price li{padding:7px 0;border-bottom:1px solid rgba(255,255,255,.14);font-size:1rem}
+  .price li::before{content:"✓ ";color:var(--blush2);font-weight:800}
+  .bump{background:rgba(255,255,255,.07);border:1.5px dashed var(--blush2);border-radius:16px;max-width:520px;margin:24px auto 0;padding:18px 20px;text-align:left}
+  .bump label{display:flex;gap:12px;cursor:pointer;align-items:flex-start}
+  .bump input{margin-top:4px;width:20px;height:20px;accent-color:var(--rose)}
+  .bump b{color:#fff}
+  .guarantee{display:flex;gap:16px;align-items:center;background:#fff;border:1px solid var(--blush);border-radius:18px;padding:22px;max-width:640px;margin:26px auto 0}
+  .guarantee .shield{font-family:Georgia,serif;font-size:2rem;background:var(--blush);border-radius:50%;width:64px;height:64px;display:flex;align-items:center;justify-content:center;color:var(--rose-d);flex:none}
+  /* FAQ */
+  .faq{max-width:720px;margin:26px auto 0}
+  .faq details{background:#fff;border:1px solid var(--blush);border-radius:14px;padding:16px 20px;margin-bottom:10px}
+  .faq summary{font-weight:700;cursor:pointer}
+  .faq p{color:var(--soft);margin-top:8px;font-size:.95rem}
+  footer{padding:50px 0 40px;text-align:center;color:var(--soft);font-size:.85rem}
+  /* LIGHTBOX */
+  #lb{position:fixed;inset:0;background:rgba(38,24,30,.9);display:none;align-items:center;justify-content:center;z-index:50;cursor:zoom-out}
+  #lb img{max-height:88vh;max-width:92vw;border-radius:12px}
+  @media (max-width:560px){ .gallery{grid-template-columns:repeat(2,1fr)} }
+</style>
+</head>
+<body>
+
+<header class="wrap">
+  <p class="kicker">Studio Pronto · Vida Prática Digital</p>
+  <h1>Um feed bonito e <em>harmônico</em>,<br>sem designer e sem travar</h1>
+  <p class="sub">26 templates prontos pro Instagram numa identidade visual só — capas de carrossel, frases, dicas, ofertas e bastidores. Você só troca a foto e o texto, no Canva ou no celular.</p>
+  <div><span class="price-chip">Pagamento único · <b>R$ 9,90</b></span></div>
+  <a class="cta" href="https://pay.cakto.com.br/3qf95kq_1545774">QUERO MEU STUDIO PRONTO</a>
+  <span class="micro">Acesso imediato após o pagamento · Garantia de 7 dias</span>
+
+  <div class="feedbox">
+    <h3>É assim que seu feed fica</h3>
+    <p>Templates de verdade do pack, na grade do seu perfil. Toque no botão e veja como eles combinam entre si.</p>
+    <div class="grid9" id="grid9"></div>
+    <button class="shuffle" id="shuffleBtn" type="button">↻ Embaralhar o feed</button>
+  </div>
+</header>
+
+<section class="wrap">
+  <p class="kicker">Prévia real</p>
+  <h2>Os 26 templates, <em>sem maquiagem</em></h2>
+  <p class="lead">Nada de mockup vazio: isto é o produto, exatamente como você recebe. Toque numa arte pra ver de perto e filtre por categoria.</p>
+  <div class="filters" id="filters">
+    <button class="on" data-f="all" type="button">Todos</button>
+    <button data-f="01-capas" type="button">Capas</button>
+    <button data-f="02-frases" type="button">Frases</button>
+    <button data-f="03-dicas" type="button">Dicas</button>
+    <button data-f="04-ofertas" type="button">Ofertas</button>
+    <button data-f="05-bastidores" type="button">Bastidores</button>
+    <button data-f="06-engajamento" type="button">Engajamento</button>
+  </div>
+  <div class="gallery" id="gallery"></div>
+</section>
+
+<section class="wrap">
+  <p class="kicker">O que você recebe</p>
+  <h2>Tudo organizado, <em>pronto pra usar hoje</em></h2>
+  <div class="cards">
+    <div class="card"><div class="n">26</div><h3>Templates em PNG 1080×1350</h3><p>O formato que o Instagram mais entrega, em 6 categorias: capas (5), frases (4), dicas (5), ofertas (5), bastidores (4) e engajamento (3).</p></div>
+    <div class="card"><div class="n">1</div><h3>Guia rápido em PDF</h3><p>Como editar no Canva grátis ou no celular, as paletas com códigos de cor, as fontes (e os equivalentes no Canva) e uma ordem sugerida pros seus primeiros 10 posts.</p></div>
+    <div class="card"><div class="n">3</div><h3>Paletas prontas</h3><p>A Rosé Premium do pack + 2 alternativas completas, pra variar sem perder a harmonia do feed.</p></div>
+    <div class="card"><div class="n">∞</div><h3>Uso livre no seu perfil</h3><p>Comprou, usou quantas vezes quiser, nos seus próprios posts e ofertas. Sem mensalidade.</p></div>
+  </div>
+</section>
+
+<section class="wrap" id="preco">
+  <p class="kicker">Investimento</p>
+  <h2>Menos que um lanche, <em>pro feed inteiro</em></h2>
+  <div class="price">
+    <div class="big"><small>R$</small> 9,90</div>
+    <p style="color:var(--blush2)">pagamento único · sem mensalidade</p>
+    <ul>
+      <li>26 templates pro Instagram (1080×1350)</li>
+      <li>Guia rápido em PDF com paletas e fontes</li>
+      <li>Funciona no Canva grátis e no celular</li>
+      <li>Acesso imediato após a confirmação</li>
+    </ul>
+    <div class="bump">
+      <label>
+        <input type="checkbox" id="bumpCheck">
+        <span><b>Sim, quero o Pack Stories &amp; Destaques por + R$ 7,90</b><br>
+        <span style="color:var(--blush2);font-size:.92rem">+20 templates verticais (1080×1920) pra Stories e capas de destaque, na mesma identidade. Opcional — você decide.</span></span>
+      </label>
+    </div>
+    <a class="cta" href="https://pay.cakto.com.br/3qf95kq_1545774" id="buyBtn">QUERO O STUDIO PRONTO</a>
+    <span class="micro" style="color:var(--blush2)">Pagamento seguro pela Cakto · Acesso imediato após a confirmação · Garantia de 7 dias</span>
+  </div>
+  <div class="guarantee">
+    <div class="shield">7</div>
+    <div><h3>Garantia incondicional de 7 dias</h3>
+    <p style="color:var(--soft)">Se não for pra você, basta pedir o reembolso dentro de 7 dias pela própria plataforma de pagamento. Sem perguntas e sem burocracia.</p></div>
+  </div>
+</section>
+
+<section class="wrap">
+  <p class="kicker">Dúvidas frequentes</p>
+  <h2>Perguntas &amp; <em>respostas</em></h2>
+  <div class="faq">
+    <details><summary>Preciso saber design?</summary><p>Não. Os templates já vêm prontos: você só coloca sua foto nos espaços marcados e digita seu texto por cima dos campos entre colchetes. O guia mostra o passo a passo com prints mentais simples, no Canva grátis ou em apps de celular.</p></details>
+    <details><summary>Preciso do Canva pago?</summary><p>Não. Tudo funciona na conta gratuita do Canva — e o guia ainda mostra a alternativa 100% no celular (CapCut/Picsart).</p></details>
+    <details><summary>Serve pro meu nicho?</summary><p>Os textos são editáveis e os temas são universais (dicas, ofertas, bastidores, frases). O pack foi pensado pra criadoras, social medias iniciantes, lojinhas e prestadoras de serviço — se você posta pra vender ou construir audiência, serve.</p></details>
+    <details><summary>Como recebo?</summary><p>Logo após a confirmação do pagamento, pela área de membros da plataforma: os 26 PNGs organizados por pasta + o guia em PDF, pra baixar no celular ou no computador.</p></details>
+    <details><summary>E se eu não gostar?</summary><p>Você tem 7 dias de garantia incondicional pra pedir o reembolso pela plataforma de pagamento.</p></details>
+  </div>
+</section>
+
+<footer class="wrap">
+  <p>Studio Pronto — Templates pro Instagram · um produto Vida Prática Digital</p>
+  <p>Feito pra quem cria conteúdo de verdade, todo dia.</p>
+</footer>
+
+<div id="lb"><img id="lbImg" alt="Prévia ampliada do template"></div>
+
+<script>
+  const T = [
+    ["01-capas","capa-01-cinco-erros","Capa · 5 erros do feed"],["01-capas","capa-02-guia-tres-passos","Capa · Guia em 3 passos"],
+    ["01-capas","capa-03-checklist","Capa · Checklist"],["01-capas","capa-04-sete-ideias","Capa · 7 ideias"],
+    ["01-capas","capa-05-carrossel-que-salva","Capa · Carrossel que salva"],
+    ["02-frases","frase-01-consistencia","Frase · Consistência"],["02-frases","frase-02-vitrine","Frase · Vitrine"],
+    ["02-frases","frase-03-feito","Frase · Feito com carinho"],["02-frases","frase-04-aparecer","Frase · Aparecer todo dia"],
+    ["03-dicas","dica-01-quatro-camadas","Dica · 4 camadas"],["03-dicas","dica-02-mito-verdade","Dica · Mito × Verdade"],
+    ["03-dicas","dica-03-legenda-tres-linhas","Dica · Legenda em 3 linhas"],["03-dicas","dica-04-voce-sabia","Dica · Você sabia"],
+    ["03-dicas","dica-05-antes-depois","Dica · Antes × Depois"],
+    ["04-ofertas","oferta-01-lancamento","Oferta · Lançamento"],["04-ofertas","oferta-02-promocao","Oferta · Promoção"],
+    ["04-ofertas","oferta-03-ultimas-vagas","Oferta · Últimas vagas"],["04-ofertas","oferta-04-depoimento","Oferta · Depoimento"],
+    ["04-ofertas","oferta-05-servicos-valores","Oferta · Serviços & valores"],
+    ["05-bastidores","bastidor-01-um-dia-comigo","Bastidor · Um dia comigo"],["05-bastidores","bastidor-02-producao-de-hoje","Bastidor · Produção de hoje"],
+    ["05-bastidores","bastidor-03-nova-semana","Bastidor · Nova semana"],["05-bastidores","bastidor-04-agenda-aberta","Bastidor · Agenda aberta"],
+    ["06-engajamento","engaj-01-enquete-ab","Engajamento · Enquete A ou B"],["06-engajamento","engaj-02-pergunta-do-dia","Engajamento · Pergunta do dia"],
+    ["06-engajamento","engaj-03-complete-a-frase","Engajamento · Complete a frase"]
+  ];
+  const src = t => `templates/${t[0]}/${t[1]}.png`;
+  // galeria com filtro
+  const gal = document.getElementById('gallery');
+  function render(f){
+    gal.innerHTML = T.filter(t => f==='all' || t[0]===f)
+      .map(t => `<figure data-src="${src(t)}"><img loading="lazy" src="${src(t)}" alt="${t[2]}"><figcaption>${t[2]}</figcaption></figure>`).join('');
+    gal.querySelectorAll('figure').forEach(fig => fig.onclick = () => {
+      document.getElementById('lbImg').src = fig.dataset.src;
+      document.getElementById('lb').style.display = 'flex';
+    });
+  }
+  render('all');
+  document.getElementById('filters').addEventListener('click', e => {
+    if(e.target.tagName !== 'BUTTON') return;
+    document.querySelectorAll('#filters button').forEach(b => b.classList.remove('on'));
+    e.target.classList.add('on'); render(e.target.dataset.f);
+  });
+  document.getElementById('lb').onclick = () => document.getElementById('lb').style.display = 'none';
+  // simulador de feed
+  const grid = document.getElementById('grid9');
+  function fillFeed(){
+    const pool = [...T].sort(() => Math.random() - .5).slice(0, 9);
+    grid.innerHTML = pool.map(t => `<img src="${src(t)}" alt="${t[2]}">`).join('');
+  }
+  fillFeed();
+  document.getElementById('shuffleBtn').onclick = fillFeed;
+</script>
+</body>
+</html>
