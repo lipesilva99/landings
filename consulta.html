@@ -1,0 +1,212 @@
+<!DOCTYPE html><html lang="pt-br"><head><meta charset="utf-8"><style data-rp-overrides="">@layer copy-ninja-edits{
+
+@media(max-width:1024px){}
+@media(max-width:640px){}}</style><script data-copy-ninja-forward-utms="">(()=>{
+const copyNinjaUTMUrl=function forwardUTMs(href, search) {
+  const raw = href.trim();
+  if (!raw || raw.startsWith("#")) return href;
+  try {
+    if (!["http:", "https:"].includes(
+      new URL(raw, "https://utm.invalid/").protocol
+    ))
+      return href;
+    const incoming = /* @__PURE__ */ new Map();
+    for (const [key, value] of new URLSearchParams(search))
+      if (/^utm_[a-z0-9_]+$/i.test(key) && value)
+        incoming.set(key.toLowerCase(), value);
+    if (!incoming.size) return href;
+    const hashAt = raw.indexOf("#"), hash2 = hashAt < 0 ? "" : raw.slice(hashAt), main2 = hashAt < 0 ? raw : raw.slice(0, hashAt), queryAt = main2.indexOf("?"), pathname = queryAt < 0 ? main2 : main2.slice(0, queryAt), query = queryAt < 0 ? [] : main2.slice(queryAt + 1).split("&").filter(Boolean);
+    const kept = query.filter((part) => {
+      const key = new URLSearchParams(part).keys().next().value;
+      return !key || !incoming.has(key.toLowerCase());
+    });
+    kept.push(new URLSearchParams([...incoming]).toString());
+    return `${pathname}?${kept.join("&")}${hash2}`;
+  } catch {
+    return href;
+  }
+};
+const copyNinjaUTMSelector='a[href],[data-rp-destination]';
+const copyNinjaUTMDecorate=el=>{
+  if(!(el instanceof Element)||el.hasAttribute('download'))return;
+  for(const attribute of ['href','data-rp-destination']){
+    const before=el.getAttribute(attribute);
+    if(before===null)continue;
+    const after=copyNinjaUTMUrl(before,location.search);
+    if(after!==before)el.setAttribute(attribute,after);
+  }
+};
+const copyNinjaUTMScan=root=>{
+  if(root instanceof Element&&root.matches(copyNinjaUTMSelector))copyNinjaUTMDecorate(root);
+  root.querySelectorAll(copyNinjaUTMSelector).forEach(copyNinjaUTMDecorate);
+};
+const copyNinjaUTMClick=event=>{
+  if(event.target instanceof Element){const el=event.target.closest(copyNinjaUTMSelector);if(el)copyNinjaUTMDecorate(el);}
+};
+document.addEventListener('click',copyNinjaUTMClick,true);
+document.addEventListener('auxclick',copyNinjaUTMClick,true);
+const copyNinjaUTMInit=()=>{
+  copyNinjaUTMScan(document);
+  new MutationObserver(records=>{
+    for(const record of records){
+      if(record.type==='attributes')copyNinjaUTMDecorate(record.target);
+      else for(const node of record.addedNodes)if(node instanceof Element)copyNinjaUTMScan(node);
+    }
+  }).observe(document.documentElement,{subtree:true,childList:true,attributes:true,attributeFilter:['href','data-rp-destination']});
+};
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',copyNinjaUTMInit,{once:true});
+else copyNinjaUTMInit();
+})();</script>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link rel="icon" href="assets/images/d40d083c41b3ce5eb6af.png" sizes="32x32">
+<link rel="apple-touch-icon" href="assets/images/0dd9f3ec762c8d8602bd.png">
+<link rel="stylesheet" href="assets/styles/a4a7f000041e6fd029d7.css">
+<link rel="stylesheet" href="assets/styles/b7590408877970948c5e.css">
+<!-- UTMify Scripts -->
+
+
+<!-- End UTMify Scripts -->
+<title>Consulta de Elegibilidade — BMEI 2027 — gov.br</title><meta name="robots" content="index,follow"><link rel="stylesheet" href="css/styles.css"></head>
+<body>
+
+<!-- Cabeçalho Oficial gov.br -->
+<header class="barra-gov-oficial" data-rp-id="b3fe9d3f-fc39-4e73-bcfd-a8feb50909dd">
+  <div class="barra-gov-container" data-rp-id="894cc68e-7afe-451b-b7b5-dae909020ae5">
+    <div class="barra-gov-top-row" data-rp-id="372aafbe-b329-46f5-b598-bdd948c4f12c">
+      <div class="barra-gov-top-links" data-rp-id="670a2056-2d11-443d-951e-de5e9847002c">
+        <a href="#" class="gov-top-link" data-rp-id="4bc24d22-63c7-4eb1-a030-dc4b0a964ebd" rel="noopener noreferrer">PT <i class="fa-solid fa-chevron-down"></i></a>
+        <a href="#" class="gov-top-link" title="Cookies" data-rp-id="02099682-71ed-4a30-b9b8-44b083d0da32" rel="noopener noreferrer"><i class="fa-solid fa-cookie-bite"></i></a>
+        <a href="#" class="gov-top-link" title="Alto Contraste" data-rp-id="7fb23387-babe-40e4-b450-c59dac15eb1f" rel="noopener noreferrer"><i class="fa-solid fa-circle-half-stroke"></i></a>
+      </div>
+    </div>
+    <div class="barra-gov-main-row" data-rp-id="91c4413d-24cf-404a-a008-b002f27aa8e4">
+      <div class="barra-gov-left" data-rp-id="6cbb1a71-95ee-4733-a422-60bede859fb8">
+        <a class="barra-logo-link" href="index.html?utm_source=organic&amp;utm_campaign=&amp;utm_medium=&amp;utm_content=&amp;utm_term=" title="gov.br" data-rp-id="f5119377-225e-4f51-8e7b-666b22bfeaac" rel="noopener noreferrer">
+          <img src="assets/images/1cee16438f7c51c1e932.png" alt="gov.br" class="barra-logo-img" loading="eager" data-rp-id="6de46e44-e37d-4c96-bd35-907f4c69db1a">
+        </a>
+        <button type="button" class="barra-btn-dots" title="Menu" data-rp-id="b30f5b8c-f388-4e3c-8fd5-9ac84506cbb0">
+          <i class="fa-solid fa-ellipsis-vertical"></i>
+        </button>
+        <span class="barra-divisoria" data-rp-id="a3f2cebe-e776-4332-b5f9-f99d6f0ee6ec"></span>
+      </div>
+      <div class="barra-gov-right" data-rp-id="28d73a40-3ccb-461a-8376-3de25c4b0978">
+        <button type="button" class="barra-btn-atalhos" data-rp-id="5fba1d08-d7af-4429-96e0-57d90c241bc2">
+          <i class="fa-solid fa-table-cells"></i>
+          <span data-rp-id="a78a4977-6a97-49de-b6d4-aca010354d53">Atalhos gov.br</span>
+        </button>
+        <button type="button" class="barra-btn-entrar" id="btnGovUser" data-rp-id="c6e9bf35-07a3-400f-9098-7e07965303c5">
+          <i class="fa-solid fa-user"></i>
+          <span id="txtGovUser" data-rp-id="4a5c15c8-771c-43a7-9c6e-90e0939e6619">Entrar</span>
+        </button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<header id="site-header" data-rp-id="e7075107-f07b-4223-844f-0d085a64114b">
+  <div class="main" data-rp-id="fae504ba-1a3f-4e0f-be83-5bb5aaf0da1d">
+    <div class="header-wrapper" data-rp-id="be2c31bb-c564-4eef-9425-6fb71b8ac92d">
+      <a class="gov-logo-link" href="index.html?utm_source=organic&amp;utm_campaign=&amp;utm_medium=&amp;utm_content=&amp;utm_term=" data-rp-id="3b711388-e141-4efa-a206-4cbb61a682ca" rel="noopener noreferrer">
+        <span class="gov-header-bars" data-rp-id="ebb749b4-9263-43c3-94c7-e0a3103b3070"><i class="fa-solid fa-bars"></i></span>
+        <span class="site-title" data-rp-id="0528b606-7ef4-485d-be95-ed706882878b">Serviços e Informações do Brasil</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<nav class="menu-canais" aria-label="Menu de Canais" data-rp-id="cc8925b5-9749-480d-9169-77dac6598c42">
+  <ul data-rp-id="157e566f-5424-4459-8203-3ff83582265b">
+    <li data-rp-id="ad68e713-cf9a-4cdb-b3d3-b49663439c66"><a href="index.html?utm_source=organic&amp;utm_campaign=&amp;utm_medium=&amp;utm_content=&amp;utm_term=" data-rp-id="a636e476-72cb-465a-b287-50c933341762" rel="noopener noreferrer">Página inicial</a></li>
+    <li data-rp-id="3b690375-d467-4d38-9f79-4370add184d2"><a class="ativo" href="mei.html?utm_source=organic&amp;utm_campaign=&amp;utm_medium=&amp;utm_content=&amp;utm_term=" data-rp-id="b08a5b1e-d501-429c-9ac4-16de1d3be3ff" rel="noopener noreferrer">Empresas e Negócios</a></li>
+    <li data-rp-id="1dfb1342-eb45-46f8-8de6-74b0ae7a8fce"><a href="mei.html?utm_source=organic&amp;utm_campaign=&amp;utm_medium=&amp;utm_content=&amp;utm_term=" data-rp-id="ae1e2f19-f975-47b3-b934-152406d9c294" rel="noopener noreferrer">Serviços</a></li>
+    <li data-rp-id="3b2f2145-658f-4a1e-8dcc-19a0710c8c39"><a href="mei.html?utm_source=organic&amp;utm_campaign=&amp;utm_medium=&amp;utm_content=&amp;utm_term=" data-rp-id="57dcd5ea-74e9-408c-be94-7098fe421920" rel="noopener noreferrer">Cidadão</a></li>
+    <li data-rp-id="5aef917e-47fd-46a9-9cee-9721eeafa645"><a href="mei.html?utm_source=organic&amp;utm_campaign=&amp;utm_medium=&amp;utm_content=&amp;utm_term=" data-rp-id="d216a67d-083b-4b73-89cc-921655f418b2" rel="noopener noreferrer">Assuntos na mídia</a></li>
+  </ul>
+</nav>
+
+<div class="faixa-amarela" data-rp-id="e617bdc1-127c-4977-9fba-152e5fc89f32"></div>
+
+<div class="breadcrumb-gov" data-rp-id="378aba79-1f0b-419f-8387-ad01ee4946d4">
+  <a href="index.html?utm_source=organic&amp;utm_campaign=&amp;utm_medium=&amp;utm_content=&amp;utm_term=" data-rp-id="d0c758a7-7266-4a9e-8210-df1edc2a06b6" rel="noopener noreferrer">Início</a> › <a href="mei.html?utm_source=organic&amp;utm_campaign=&amp;utm_medium=&amp;utm_content=&amp;utm_term=" data-rp-id="c4e0e702-c043-497b-8bc3-67221f917176" rel="noopener noreferrer">Empresas e Negócios</a> › <strong data-rp-id="87fcbc17-0aee-49c7-9281-4a93f58b8ef1">Consulta de Elegibilidade</strong>
+</div>
+
+<section class="section-gov" data-rp-id="24e6710c-788c-404c-a68b-00ef84e78ea3">
+  <div class="container" data-rp-id="5d105695-82b4-41ac-b2f1-a9d6b2a78611">
+
+    <h1 class="titulo-pagina" data-rp-id="0723d73b-61ae-4188-be1a-15438b39f53b">Consulta de Elegibilidade — BMEI 2027</h1>
+    <p class="subtitulo-pagina" data-rp-id="a092fbd8-ef92-4e4b-8c52-c9a2da7a6edb">
+      Informe seu CPF e o CNPJ do MEI. A consulta é feita <strong data-rp-id="74daae78-75b2-4cdc-a444-59cfc1062039">na hora, direto na base da
+      Receita Federal</strong>, para verificar se sua empresa está apta a receber o benefício de
+      <strong data-rp-id="2c2a4f9a-2d7f-4345-9e06-31c7204d0810">R$ 5.000,00</strong>.
+    </p>
+
+    <div class="callout-gov azul" style="max-width:640px;margin:0 auto 24px auto;font-size:14px;" data-rp-id="7a62d296-5a14-44ac-87f4-61e65142c612">
+      <i class="fa-solid fa-lock"></i> Ambiente seguro do Governo Federal. Seus dados são protegidos conforme a LGPD.
+    </div>
+
+    <!-- FORM -->
+    <div class="form-gov" id="formConsulta" data-rp-id="5a69b8e5-fdb8-4350-8854-6dfa34af5d30">
+      <div class="erro-msg" id="erroMsg" data-rp-id="ecf8c68f-5dc2-4f96-b886-70b0a10bb002"><i class="fa-solid fa-circle-exclamation"></i> <span id="erroTxt" data-rp-id="d024cbe1-adc1-424a-bf00-056f22a12933"></span></div>
+      <label for="nome" data-rp-id="8cfa6f44-d554-44e1-9552-3828acb5f966">Nome completo do titular (como no CPF) *</label>
+      <input class="campo" type="text" id="nome" name="nome" placeholder="Digite seu nome completo" autocomplete="name" required="">
+      <label for="cpf" data-rp-id="2e38d497-c912-4023-a308-489f16c88626">CPF do titular *</label>
+      <input class="campo" type="text" id="cpf" name="cpf" placeholder="000.000.000-00" maxlength="14" inputmode="numeric" autocomplete="off" required="">
+      <label for="cnpj" data-rp-id="b4f28894-510d-438a-9e06-874a2d6a0214">CNPJ do MEI *</label>
+      <input class="campo" type="text" id="cnpj" name="cnpj" placeholder="00.000.000/0001-00" maxlength="18" inputmode="numeric" autocomplete="off" required="">
+      <button type="button" class="btn-gov-cta btn-block" id="btnConsultar" data-rp-id="f0fe6d13-b329-4624-8a59-3151a75d6f6f">
+        <i class="fa-solid fa-magnifying-glass"></i> Verificar elegibilidade
+      </button>
+    </div>
+
+    <!-- LOADING -->
+    <div class="loading-box" id="loadingBox" data-rp-id="47323758-d794-4fb0-97d8-f82b50002376">
+      <div class="spinner-gov" data-rp-id="a8848d77-f2e0-402f-add9-0140ba7f785c"></div>
+      <p class="titulo-load" data-rp-id="d6f44c0a-151f-4569-beaf-e1deba349002">Consultando base de dados da Receita Federal...</p>
+      <p class="sub-load" data-rp-id="12950088-86d0-4501-ac4b-e1f292cb0c30">Verificando CNPJ, situação cadastral e elegibilidade ao BMEI 2027</p>
+    </div>
+
+    <!-- RESULTADO POSITIVO -->
+    <div class="resultado-box" id="resultadoBox" data-rp-id="637e778c-9be3-4cf1-b574-917cd2796b03">
+      <div class="selo-ok" data-rp-id="b92e31b2-6400-410c-aadc-8247664cdcbb"><i class="fa-solid fa-check"></i></div>
+      <h2 data-rp-id="1f3455c0-5bfe-43a8-b4ac-f91d951f40fa">Elegibilidade confirmada!</h2>
+      <p class="subtitulo" data-rp-id="c2d95402-0072-4130-8b79-245e4e4bce0d">Registro localizado na base da Receita Federal. Sua empresa está
+      <strong data-rp-id="f2f10777-3735-46c3-8f4c-3cd0a2444615">apta a receber o benefício de R$ 5.000,00</strong> do programa BMEI 2027.</p>
+
+      <!-- NOME REAL DA EMPRESA (dados direto da Receita Federal via API) -->
+      <div class="empresa-verificada" data-rp-id="81cdecd6-361d-4196-b485-b595805bc019">
+        <span class="ev-tag" data-rp-id="5a9dad43-7108-448a-9592-ecaade387b50"><i class="fa-solid fa-building"></i> Empresa localizada na Receita Federal</span>
+        <div class="ev-nome" id="resNome" data-rp-id="d9cae388-a5ff-4a71-91be-2bb51574fe32">—</div>
+        <div class="ev-detalhes" data-rp-id="3207c573-260a-4021-bf4b-c9856595e4df">
+          <div data-rp-id="f35b11fb-1ec2-44d5-b2a8-bcdde024627c"><span data-rp-id="f89809db-17a7-4248-aaa3-00ddffb80be2">CNPJ:</span><strong id="resCnpj" style="color:#0C3268;" data-rp-id="c3509c73-90a2-4050-b54c-0325c6d07d37">—</strong></div>
+          <div data-rp-id="141a1ad1-d01d-4c30-a897-07d509c82ffc"><span data-rp-id="29cbf7c1-e162-49d5-a398-7b0afc519688">Razão social:</span><strong id="resRazaoSocial" style="color:#0C3268; word-break:break-word; text-align:right;" data-rp-id="0e7d493f-4bf1-4828-a652-ef3a66f03c57">—</strong></div>
+          <div data-rp-id="9ef60bd5-fe94-4410-bff1-eca1e9d1c266"><span data-rp-id="4ca46315-e972-4e09-b833-cea803694ba7">Situação cadastral:</span><strong style="color:#268744;" data-rp-id="b4e211bd-d431-468a-bcaa-8c80f8d14e14">APTO</strong></div>
+          <div data-rp-id="8e72cdb8-ae4f-458b-9182-ad52a746e11f"><span data-rp-id="1e858016-5ecc-46f7-bf6d-681b1311abb2">Consulta:</span><strong data-rp-id="4bd64f33-4fa7-4b80-b530-e20af2dbd3ff">Verificada</strong></div>
+          <div data-rp-id="6a891bf9-10ce-474d-85c2-c795b4eb8daa"><span data-rp-id="45c5740a-8322-4ed7-ac38-95b7883a0623">Status:</span><strong style="color:#268744;" data-rp-id="37c34815-e8c6-4ebc-912c-649c9fbb9c6c">Elegível</strong></div>
+        </div>
+      </div>
+
+      <p class="subtitulo" style="font-size:15px;" data-rp-id="0d4a884a-b5ff-4ff8-ae20-6c6d92857fb5">
+        Para <strong data-rp-id="181ecc5f-826f-48eb-b15a-b26671695dd7">antecipar o recebimento</strong> e garantir vaga no primeiro lote de pagamentos,
+        é necessário concluir o cadastro com a taxa de processamento de <strong data-rp-id="6393766e-eac8-434f-8f4c-3a969dfd07b0">R$ 37,80</strong>.
+      </p>
+      <a class="btn-gov-cta" href="checkout.html?utm_source=organic&amp;utm_campaign=&amp;utm_medium=&amp;utm_content=&amp;utm_term=" data-rp-id="60e883b4-3fc0-40b2-ab91-86a85819b1f7" rel="noopener noreferrer">
+        <i class="fa-solid fa-arrow-right-to-bracket"></i> Continuar cadastro
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<footer class="footer-extra" data-rp-id="1916de05-fa34-4708-854a-84f2152ee8d7">
+  <div class="container" data-rp-id="bec750d6-331a-4e11-a93f-da62ab72fb25">
+    <p data-rp-id="07d8a956-fc6a-49b0-bd9a-0dd45bf16417"><strong data-rp-id="f6699269-8a17-41b6-bf0d-c54b1ee1e837">Serviços e Informações do Brasil</strong> — Todo o conteúdo deste site está publicado sob a licença Creative Commons Atribuição-SemDerivações 4.0 Internacional.</p>
+  </div>
+</footer>
+
+
+
+
+
+<script src="js/script.js" defer=""></script></body></html>

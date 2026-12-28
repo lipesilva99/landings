@@ -1,0 +1,29 @@
+{
+  "pages": 6,
+  "images": 5,
+  "fonts": 14,
+  "scripts": 6,
+  "assets": 26,
+  "pixel": false,
+  "checkout": false,
+  "warnings": [
+    "Iframe externo mantido no export: https://pixmeiempreendedor.netlify.app/?utm_source=organic&utm_campaign=&utm_medium=&utm_content=&utm_term=",
+    "Iframe externo mantido no export: https://pixmeiempreendedor.netlify.app/mei?utm_source=organic&utm_campaign=&utm_medium=&utm_content=&utm_term=",
+    "Iframe externo mantido no export: https://pixmeiempreendedor.netlify.app/checkout?utm_source=organic&utm_campaign=&utm_medium=&utm_content=&utm_term=",
+    "Página não importada: https://pixmeiempreendedor.netlify.app/api/consulta-cpf.php?cpf=. O servidor respondeu HTTP 400.",
+    "Iframe externo mantido no export: https://pixmeiempreendedor.netlify.app/checkout2.html?utm_source=organic&utm_campaign=&utm_medium=&utm_content=&utm_term=",
+    "Página não importada: https://pixmeiempreendedor.netlify.app/api/gerar-pix.php. O servidor respondeu HTTP 405.",
+    "Iframe externo mantido no export: https://pixmeiempreendedor.netlify.app/obrigado.html?utm_source=organic&utm_campaign=&utm_medium=&utm_content=&utm_term=",
+    "Página não importada: https://pixmeiempreendedor.netlify.app/api/status-pix.php?id=. O servidor respondeu HTTP 400.",
+    "Scripts originais foram preservados, mas ficam desativados por padrão para evitar que sobrescrevam suas edições. Você pode incluí-los no ZIP em Configurações.",
+    "Formulários e serviços externos podem exigir o backend original; teste-os na hospedagem de destino.",
+    "5 recurso(s) mantido(s) como URL externa; precisam de conexão à internet."
+  ],
+  "external": [
+    "https://pixmeiempreendedor.netlify.app/?utm_source=organic&utm_campaign=&utm_medium=&utm_content=&utm_term=",
+    "https://pixmeiempreendedor.netlify.app/obrigado.html?utm_source=organic&utm_campaign=&utm_medium=&utm_content=&utm_term=",
+    "https://pixmeiempreendedor.netlify.app/checkout?utm_source=organic&utm_campaign=&utm_medium=&utm_content=&utm_term=",
+    "https://pixmeiempreendedor.netlify.app/mei?utm_source=organic&utm_campaign=&utm_medium=&utm_content=&utm_term=",
+    "https://pixmeiempreendedor.netlify.app/checkout2.html?utm_source=organic&utm_campaign=&utm_medium=&utm_content=&utm_term="
+  ]
+}
